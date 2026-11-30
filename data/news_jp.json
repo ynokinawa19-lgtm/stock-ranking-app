@@ -1,6 +1,12 @@
 {
   "7203.T": [
     {
+      "title": "Musk Calls Model Y “the Best-Selling Car on Earth.” In Europe, It Trails Only a Car a Third Its Price",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/musk-calls-model-y-the-best-selling-car-on-earth-in-europe-it-trails-only-a-car-a-third-its-price?ref=yahoofinance&tlnk=yf-261129-57mpmh42",
+      "published_at": "2026-11-29T17:59:40Z"
+    },
+    {
       "title": "Honda Motor (TSE:7267) Recalls 810,592 US Vehicles And Unveils Avancier Hybrid SUV",
       "publisher": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/honda-motor-tse-7267-recalls-151437304.html",
@@ -23,12 +29,6 @@
       "publisher": "Reuters",
       "url": "https://finance.yahoo.com/economy/policy/articles/horsepower-firepower-japan-draws-auto-041424285.html",
       "published_at": "2026-11-24T12:31:58Z"
-    },
-    {
-      "title": "Honda Recalls Vehicles Over Potential Takata Airbag Inflator Defect",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/healthcare/articles/honda-recalls-vehicles-over-potential-112000213.html",
-      "published_at": "2026-11-24T11:20:00Z"
     }
   ],
   "6758.T": [
@@ -65,37 +65,49 @@
   ],
   "9984.T": [
     {
+      "title": "Nikkei Rises 1.5%, Led by Chip Stocks",
+      "publisher": "The Wall Street Journal",
+      "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-5-led-by-chip-stocks-27f714ce?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-11-30T00:24:00Z"
+    },
+    {
+      "title": "Lasertec (TSE:6920) Stock Looks Fully Valued Against Future Cash Flow",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/lasertec-tse-6920-stock-looks-190551138.html",
+      "published_at": "2026-11-29T19:05:51Z"
+    },
+    {
+      "title": "Arm Is Down 25% in a Month, but Rene Haas Calls $2 Billion in Chip Sales “Now Very Achievable”",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/arm-is-down-25-in-a-month-but-rene-haas-calls-2-billion-in-chip-sales-now-very-achievable?ref=yahoofinance&tlnk=yf-261129-w65w92w6",
+      "published_at": "2026-11-29T16:45:47Z"
+    },
+    {
+      "title": "Is Microsoft Office's Moat In Trouble?",
+      "publisher": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/11/28/is-microsoft-office-s-moat-in-trouble/",
+      "published_at": "2026-11-28T15:20:02Z"
+    },
+    {
       "title": "Arm Holdings Stocks Climb 3.12% as CEO Haas Commits Through 2033",
       "publisher": "GuruFocus.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-stocks-climb-3-180219496.html",
       "published_at": "2026-11-27T18:02:19Z"
-    },
-    {
-      "title": "Asian Markets Rise as AI Sentiment Stabilizes",
-      "publisher": "The Wall Street Journal",
-      "url": "https://www.wsj.com/finance/asian-markets-mostly-higher-as-sentiment-stabilizes-8f998c4d?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-11-27T05:53:00Z"
-    },
-    {
-      "title": "SoftBank’s “Worst Sell-Off” Since ’08 Is Bad News for Arm. Here’s the Number That Matters",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/softbanks-worst-sell-off-since-08-is-bad-news-for-arm-heres-the-number-that-matters?ref=yahoofinance&tlnk=yf-261127-3ggwv4gr",
-      "published_at": "2026-11-27T03:08:55Z"
-    },
-    {
-      "title": "SoftBank Group Stocks Jump 7.32% as AI Rebound Lifts Tokyo After a 14.83% Rout",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-group-stocks-jump-7-184827003.html",
-      "published_at": "2026-11-26T18:48:27Z"
-    },
-    {
-      "title": "SoftBank Credit Risk Hits Four-Year High Amid $64.6 Billion OpenAI Bet",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/technology/ai/articles/softbank-credit-risk-hits-four-174902595.html",
-      "published_at": "2026-11-26T17:49:02Z"
     }
   ],
   "8306.T": [
+    {
+      "title": "CoreWeave Can Borrow at About 7% Against Meta’s Contract. Its Unsecured Bonds Yield Nearly 18%",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/coreweave-can-borrow-at-about-7-against-metas-contract-its-unsecured-bonds-yield-nearly-18?ref=yahoofinance&tlnk=yf-261128-87q8f2mq",
+      "published_at": "2026-11-28T11:19:11Z"
+    },
+    {
+      "title": "Mitsubishi UFJ Financial Group (TSE:8306) Stock Trades Below Fair Value After A Very Large 5 Year Run",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mitsubishi-ufj-financial-group-tse-051745981.html",
+      "published_at": "2026-11-28T05:17:45Z"
+    },
     {
       "title": "CoreWeave Eyes $4.5B Loan, but Bankruptcy Odds Rise to 21% on Prediction Markets",
       "publisher": "Benzinga Prediction Markets",
@@ -113,18 +125,6 @@
       "publisher": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/why-mitsubishi-ufj-financial-group-051548046.html",
       "published_at": "2026-11-27T05:15:48Z"
-    },
-    {
-      "title": "CoreWeave Seeks $4.5 Billion Meta-Backed Loan as Bond Yields Hit 18%",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-seeks-4-5-billion-163142061.html",
-      "published_at": "2026-11-26T16:31:42Z"
-    },
-    {
-      "title": "CoreWeave Can Now Borrow at 7% With Meta’s Name on the Loan",
-      "publisher": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/11/26/coreweave-can-now-borrow-at-7-with-metas-name-on-the-loan/",
-      "published_at": "2026-11-26T15:48:20Z"
     }
   ],
   "6501.T": [
@@ -289,6 +289,12 @@
   ],
   "6861.T": [
     {
+      "title": "Keyence (TSE:6861) Stock Could Sit Above Fair Value On Earnings",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/keyence-tse-6861-stock-could-051708042.html",
+      "published_at": "2026-11-28T05:17:08Z"
+    },
+    {
       "title": "AI Elite Lose $18 Billion as Chip Stock Rout Spreads to Asia",
       "publisher": "Bloomberg",
       "url": "https://finance.yahoo.com/technology/ai/articles/ai-elite-lose-18-billion-072248780.html",
@@ -311,12 +317,6 @@
       "publisher": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/keyence-tse-6861-stock-looks-211659991.html",
       "published_at": "2026-10-09T21:16:59Z"
-    },
-    {
-      "title": "Are Industrial Products Stocks Lagging  Keyence (KYCCF) This Year?",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/industrial-products-stocks-lagging-keyence-124004935.html",
-      "published_at": "2026-10-09T12:40:04Z"
     }
   ],
   "7974.T": [
