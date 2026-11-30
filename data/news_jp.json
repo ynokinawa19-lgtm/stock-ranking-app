@@ -1,6 +1,18 @@
 {
   "7203.T": [
     {
+      "title": "Toyota’s global sales fall 6% in October",
+      "publisher": "Just Auto",
+      "url": "https://www.just-auto.com/news/toyotas-global-sales-fall-6-in-october/",
+      "published_at": "2026-11-30T10:27:07Z"
+    },
+    {
+      "title": "Bank of Japan’s Governor Signals Possible December Rate Hike",
+      "publisher": "The Wall Street Journal",
+      "url": "https://www.wsj.com/economy/central-banking/boj-governor-signals-possible-december-rate-hike-1879923d?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-11-30T05:57:00Z"
+    },
+    {
       "title": "Musk Calls Model Y “the Best-Selling Car on Earth.” In Europe, It Trails Only a Car a Third Its Price",
       "publisher": "TIKR",
       "url": "https://www.tikr.com/blog/musk-calls-model-y-the-best-selling-car-on-earth-in-europe-it-trails-only-a-car-a-third-its-price?ref=yahoofinance&tlnk=yf-261129-57mpmh42",
@@ -17,21 +29,15 @@
       "publisher": "Just Auto",
       "url": "https://www.just-auto.com/news/six-japanese-automakers-bt134bn-investment-thailand/",
       "published_at": "2026-11-26T10:34:58Z"
-    },
-    {
-      "title": "Toyota's 2027 Sienna brings a surprising gas-saving upgrade",
-      "publisher": "TheStreet",
-      "url": "https://www.thestreet.com/automotive/toyotas-2027-sienna-brings-a-surprising-gas-saving-upgrade",
-      "published_at": "2026-11-24T22:47:00Z"
-    },
-    {
-      "title": "From horsepower to firepower, Japan draws auto suppliers into major arms buildup",
-      "publisher": "Reuters",
-      "url": "https://finance.yahoo.com/economy/policy/articles/horsepower-firepower-japan-draws-auto-041424285.html",
-      "published_at": "2026-11-24T12:31:58Z"
     }
   ],
   "6758.T": [
+    {
+      "title": "Acorns CEO: You should get to decide where your tax dollars go",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/acorns-ceo-decide-where-tax-110000465.html",
+      "published_at": "2026-11-30T11:00:00Z"
+    },
     {
       "title": "Zacks Industry Outlook Highlights Sony, Dolby Laboratories and Sonos",
       "publisher": "Zacks",
@@ -55,21 +61,9 @@
       "publisher": "Investor's Business Daily",
       "url": "https://www.investors.com/news/technology/ttwo-stock-gta-6-smashes-sales-records/?src=A00220&yptr=yahoo",
       "published_at": "2026-11-20T21:32:20Z"
-    },
-    {
-      "title": "Grand Theft Auto VI Arrives: Why Take-Two Is a Waiting Game",
-      "publisher": "MarketBeat",
-      "url": "https://www.marketbeat.com/articles/grand-theft-auto-vi-arrives-why-take-two-is-a-waiting-game/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "published_at": "2026-11-19T19:10:00Z"
     }
   ],
   "9984.T": [
-    {
-      "title": "Nikkei Rises 1.5%, Led by Chip Stocks",
-      "publisher": "The Wall Street Journal",
-      "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-5-led-by-chip-stocks-27f714ce?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-11-30T00:24:00Z"
-    },
     {
       "title": "Lasertec (TSE:6920) Stock Looks Fully Valued Against Future Cash Flow",
       "publisher": "Simply Wall St.",
@@ -93,9 +87,21 @@
       "publisher": "GuruFocus.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-stocks-climb-3-180219496.html",
       "published_at": "2026-11-27T18:02:19Z"
+    },
+    {
+      "title": "This Beaten-Down AI Stock Looks Dirt Cheap at 4 Times Earnings With 130% Upside",
+      "publisher": "Barchart",
+      "url": "https://www.barchart.com/story/news/9034648/this-beaten-down-ai-stock-looks-dirt-cheap-at-4-times-earnings-with-130-upside",
+      "published_at": "2026-11-27T16:30:04Z"
     }
   ],
   "8306.T": [
+    {
+      "title": "Fed Says Banks Have Nearly $1 Trillion Riding on AI. JPMorgan and Peers Has Spent 6 Months Trying to Sell $38 Billion",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/fed-says-banks-have-nearly-1-trillion-riding-on-ai-jpmorgan-and-peers-has-spent-6-months-trying-to-sell-38-billion?ref=yahoofinance&tlnk=yf-261130-pcr67r6x",
+      "published_at": "2026-11-30T05:29:45Z"
+    },
     {
       "title": "CoreWeave Can Borrow at About 7% Against Meta’s Contract. Its Unsecured Bonds Yield Nearly 18%",
       "publisher": "TIKR",
@@ -119,12 +125,6 @@
       "publisher": "Zacks",
       "url": "https://finance.yahoo.com/markets/currencies/articles/whats-next-dollar-rally-etfs-154500717.html",
       "published_at": "2026-11-27T15:45:00Z"
-    },
-    {
-      "title": "Why Is Mitsubishi UFJ Financial Group (TSE:8306) Raising Buybacks And Dividends?",
-      "publisher": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-mitsubishi-ufj-financial-group-051548046.html",
-      "published_at": "2026-11-27T05:15:48Z"
     }
   ],
   "6501.T": [
