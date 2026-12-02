@@ -1,6 +1,12 @@
 {
   "7203.T": [
     {
+      "title": "Plan to Curb Emissions From Shipping Is Delayed, Again",
+      "publisher": "The Wall Street Journal",
+      "url": "https://www.wsj.com/logistics-report/plan-to-curb-emissions-from-shipping-is-delayed-again-5445387c?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-02T11:51:00Z"
+    },
+    {
       "title": "What Do ON Semiconductor (ON) Deals In Electrified Vehicles Mean For Its Stock?",
       "publisher": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-deals-electrified-vehicles-mean-221038511.html",
@@ -23,12 +29,6 @@
       "publisher": "The Wall Street Journal",
       "url": "https://www.wsj.com/economy/central-banking/boj-governor-signals-possible-december-rate-hike-1879923d?siteid=yhoof2&yptr=yahoo",
       "published_at": "2026-11-30T05:57:00Z"
-    },
-    {
-      "title": "Musk Calls Model Y “the Best-Selling Car on Earth.” In Europe, It Trails Only a Car a Third Its Price",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/musk-calls-model-y-the-best-selling-car-on-earth-in-europe-it-trails-only-a-car-a-third-its-price?ref=yahoofinance&tlnk=yf-261129-57mpmh42",
-      "published_at": "2026-11-29T17:59:40Z"
     }
   ],
   "6758.T": [
@@ -65,6 +65,18 @@
   ],
   "9984.T": [
     {
+      "title": "Broadcom’s OpenAI Chips Are Being Financed “in the High Teens.” Here’s How Much Rides on It",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/broadcoms-openai-chips-are-being-financed-in-the-high-teens-heres-how-much-rides-on-it?ref=yahoofinance&tlnk=yf-261202-m7q97p7m",
+      "published_at": "2026-12-02T14:26:16Z"
+    },
+    {
+      "title": "OpenAI Reportedly in Talks to Deploy 300 MW of Custom AI Chips at SB Energy’s Texas Data Centre",
+      "publisher": "InvestorsHub",
+      "url": "https://investorshub.advfn.com/market-news/article/41061/openai-reportedly-in-talks-to-deploy-300-mw-of-custom-ai-chips-at-sb-energys-texas-data-centre",
+      "published_at": "2026-12-02T11:14:20Z"
+    },
+    {
       "title": "Asian Equities Off Their Highs After Nvidia CEO’s Testimony",
       "publisher": "The Wall Street Journal",
       "url": "https://www.wsj.com/finance/stocks/asian-equities-climb-as-ai-optimism-persists-6458d996?siteid=yhoof2&yptr=yahoo",
@@ -81,21 +93,15 @@
       "publisher": "Reuters",
       "url": "https://finance.yahoo.com/markets/articles/morning-bid-santa-rally-coming-053403511.html",
       "published_at": "2026-12-01T05:34:03Z"
-    },
-    {
-      "title": "SoftBank Group Stocks Rise 3.50% as Chip Rally Lifts Nikkei Above 60,000",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-group-stocks-rise-3-182959003.html",
-      "published_at": "2026-11-30T18:29:59Z"
-    },
-    {
-      "title": "Applied Materials Stocks Climb 3.49% as Chip-Equipment Makers Rally From Tokyo to Wall Street",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-stocks-climb-3-182433128.html",
-      "published_at": "2026-11-30T18:24:33Z"
     }
   ],
   "8306.T": [
+    {
+      "title": "Update: Market Chatter: CoreWeave to Raise $4.3 Billion Through Loan Backed by Meta Contract",
+      "publisher": "MT Newswires",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-coreweave-raise-4-152647684.html",
+      "published_at": "2026-12-02T15:26:47Z"
+    },
     {
       "title": "MUFG Expects Modest Canadian Dollar Gains in 2027 Amid Economic Weakness, US Trade Uncertainty",
       "publisher": "MT Newswires",
@@ -119,12 +125,6 @@
       "publisher": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/article/coreweave-seeks-43-billion-loan-tied-to-meta-contract-133814476.html",
       "published_at": "2026-11-30T13:38:14Z"
-    },
-    {
-      "title": "3 ETFs That Give You Mitsubishi UFJ In Very Different Ways",
-      "publisher": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-mitsubishi-ufj-very-201019768.html",
-      "published_at": "2026-11-30T20:10:19Z"
     }
   ],
   "6501.T": [
@@ -263,12 +263,6 @@
       "published_at": "2026-12-02T05:23:00Z"
     },
     {
-      "title": "World stocks are mixed after a tech-led rebound on Wall Street",
-      "publisher": "Associated Press",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-tech-043317176.html",
-      "published_at": "2026-12-02T04:33:17Z"
-    },
-    {
       "title": "Nvidia Fallout Raises China Retaliation Risk. Here’s What to Monitor.",
       "publisher": "Barrons.com",
       "url": "https://www.barrons.com/articles/nvidia-fallout-china-retaliation-risk-f8617ebd?siteid=yhoof2&yptr=yahoo",
@@ -285,6 +279,12 @@
       "publisher": "GuruFocus.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-stocks-climb-3-182433128.html",
       "published_at": "2026-11-30T18:24:33Z"
+    },
+    {
+      "title": "Advantest Stocks Jump 6.00% as Chip-Test Leader Helps Push Nikkei Above 60,000",
+      "publisher": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/advantest-stocks-jump-6-00-180609580.html",
+      "published_at": "2026-11-30T18:06:09Z"
     }
   ],
   "6861.T": [
@@ -452,7 +452,7 @@
       "title": "Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally",
       "publisher": "Reuters",
       "url": "https://finance.yahoo.com/markets/world-indices/articles/buffetts-big-bet-japan-trading-014457358.html",
-      "published_at": "2026-12-02T06:35:00Z"
+      "published_at": "2026-12-02T09:39:12Z"
     },
     {
       "title": "Mitsubishi’s global output plunges 18% in October",
