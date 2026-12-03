@@ -1,37 +1,43 @@
 {
   "AAPL": [
     {
-      "title": "Apple’s Global Smartphone Revenue Share Rises To 50% In Q3 Even As iPhone Shipments Fall, Reports Counterpoint Research",
-      "publisher": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/apple-s-global-smartphone-revenue-share-rises-to-50-in-q3-even-as-i-phone-shipments-fall-reports-counterpoint-research/cN55qpwR9A2",
-      "published_at": "2026-12-03T13:55:30Z"
+      "title": "Meta considers smartphone and 'constellation' of other AI devices",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html",
+      "published_at": "2026-12-03T18:57:35Z"
     },
     {
-      "title": "What Is Apple No Longer Telling You?",
-      "publisher": "Trefis",
-      "url": "https://www.trefis.com/stock/aapl/articles/630986/what-is-apple-no-longer-telling-you/2026-12-03",
-      "published_at": "2026-12-03T13:27:41Z"
+      "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
+      "published_at": "2026-12-03T16:33:17Z"
     },
     {
-      "title": "Apple’s iPhone Duo closes in on Samsung’s Fold8 in early sales",
-      "publisher": "Investing.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-iphone-duo-closes-samsung-132417078.html",
-      "published_at": "2026-12-03T13:24:17Z"
+      "title": "Apple's new iPhone Duo is already showing cracking signs",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/apples-new-iphone-duo-is-already-showing-cracking-signs-150705968.html",
+      "published_at": "2026-12-03T15:07:05Z"
     },
     {
-      "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
-      "publisher": "The Wall Street Journal",
-      "url": "https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-03T13:22:00Z"
+      "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
+      "publisher": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/",
+      "published_at": "2026-12-03T20:35:01Z"
     },
     {
-      "title": "How Investors May Respond To Apple (AAPL) Backing Quantum Safe Encryption",
-      "publisher": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-apple-aapl-131050938.html",
-      "published_at": "2026-12-03T13:10:50Z"
+      "title": "Dave Ramsey Knows People Who Sold Their Companies to Warren Buffett. Here's What Buffett Did Next",
+      "publisher": "Benzinga",
+      "url": "https://finance.yahoo.com/small-business/articles/dave-ramsey-knows-people-sold-195013565.html",
+      "published_at": "2026-12-03T19:50:13Z"
     }
   ],
   "MSFT": [
+    {
+      "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
+      "published_at": "2026-12-03T16:33:17Z"
+    },
     {
       "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
       "publisher": "Yahoo Finance",
@@ -39,255 +45,267 @@
       "published_at": "2026-12-02T22:00:11Z"
     },
     {
-      "title": "Jensen Huang returns to offense ahead of his Senate testimony",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
-      "published_at": "2026-12-02T22:16:27Z"
+      "title": "Snowflake Admits It: “AI Margins Are Lower.” The Microsoft Contract Is Great News, But It Can’t Save Snowflake From a Less-Profitable Future",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/snowflake-admits-it-ai-margins-are-lower-the-microsoft-contract-is-great-news-but-it-cant-save-snowflake-from-a-less-profitable-future?ref=yahoofinance&tlnk=yf-261203-jh3gpr3q",
+      "published_at": "2026-12-03T20:35:40Z"
     },
     {
-      "title": "Snowflake shares rise as revenue beat and AI demand offset earnings miss",
-      "publisher": "Proactive",
-      "url": "https://www.proactiveinvestors.com/companies/news/1102914/snowflake-shares-rise-as-revenue-beat-and-ai-demand-offset-earnings-miss-1102914.html",
-      "published_at": "2026-12-03T13:50:00Z"
+      "title": "Qualtrics appoints Microsoft, Amazon veteran chief customer officer",
+      "publisher": "CX Dive",
+      "url": "https://www.customerexperiencedive.com/news/qualtrics-appoints-former-microsoft-amazon-executive-chief-customer-office/876322/",
+      "published_at": "2026-12-03T20:26:00Z"
     },
     {
-      "title": "Bitcoin Dives, Cryptocurrency Stocks Jump As AI Sparks Rush To Encryption Upgrades",
-      "publisher": "Investor's Business Daily",
-      "url": "https://www.investors.com/news/technology/bitcoin-dives-cryptocurrency-stocks-tech-giants-government-post-quantum-encryption-artificial-intelligence/?src=A00220&yptr=yahoo",
-      "published_at": "2026-12-03T13:48:41Z"
-    },
-    {
-      "title": "Gold and Silver Climb Amid Crypto Chaos: Are They the Safest Bets Now?",
-      "publisher": "BeInCrypto",
-      "url": "https://beincrypto.com/gold-silver-surge-market-turbulence-safe-havens/",
-      "published_at": "2026-12-03T13:26:41Z"
+      "title": "Cloudflare CEO’s Ominous Cryptography Tweet Nukes Bitcoin",
+      "publisher": "Moby",
+      "url": "https://app.moby.co/home/news/news-cloudflare-ceos-ominous-cryptography-tweet-nukes-bitcoin?utm_source=yahoo_finance&utm_medium=rss",
+      "published_at": "2026-12-03T19:34:47Z"
     }
   ],
   "NVDA": [
     {
-      "title": "What to expect from Nvidia CEO Jensen Huang's public Senate hearing",
+      "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html",
+      "published_at": "2026-12-03T20:53:44Z"
+    },
+    {
+      "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
       "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/what-to-expect-from-nvidia-ceo-jensen-huangs-public-senate-hearing-135725860.html",
-      "published_at": "2026-12-03T13:57:25Z"
+      "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
+      "published_at": "2026-12-03T20:11:23Z"
     },
     {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq futures drop, crypto plunges amid encryption fears",
+      "title": "Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony",
       "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html",
-      "published_at": "2026-12-03T09:18:40Z"
+      "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-faces-bruising-questions-in-chip-smuggling-testimony-191900277.html",
+      "published_at": "2026-12-03T19:19:00Z"
     },
     {
-      "title": "Nvidia CEO testimony live: Jensen Huang appears before Senate Banking Committee",
-      "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/live/nvidia-ceo-testimony-live-jensen-huang-appears-before-senate-banking-committee-120000965.html",
-      "published_at": "2026-12-03T12:00:00Z"
+      "title": "Why Jensen Huang's 2 main defenses don't really add up",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/why-jensen-huangs-2-main-defenses-dont-really-add-up-192432991.html",
+      "published_at": "2026-12-03T19:24:32Z"
     },
     {
-      "title": "Nvidia stock leads chip sector lower ahead of Jensen Huang's testimony before Congress",
-      "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-lawmakers-continue-questioning-jensen-huang-questioning-130003922.html",
-      "published_at": "2026-12-03T13:00:03Z"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony",
-      "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-commits-to-stopping-chip-smuggling-ahead-of-senate-testimony-031114430.html",
-      "published_at": "2026-12-03T03:11:14Z"
+      "title": "Senate committee votes to subpoena Commerce Sec. Howard Lutnick if he skips hearing",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/senate-committee-votes-to-subpoena-commerce-sec-howard-lutnick-if-he-skips-hearing-190330597.html",
+      "published_at": "2026-12-03T19:03:30Z"
     }
   ],
   "GOOGL": [
     {
-      "title": "Millennium Added $1B+ to Broadcom While Dalio Cut Marvell Again—Why Hedge Funds Favor Broadcom’s Scale",
+      "title": "Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity?",
+      "publisher": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/03/alphabet-stock-to-avoid-or-once-in-a-decade-buying-opportunity/",
+      "published_at": "2026-12-03T21:05:01Z"
+    },
+    {
+      "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
+      "publisher": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/",
+      "published_at": "2026-12-03T20:35:01Z"
+    },
+    {
+      "title": "Why Is Alphabet (GOOGL) Spending $17 Billion On A Georgia Data Center?",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/articles/why-alphabet-googl-spending-17-201439570.html",
+      "published_at": "2026-12-03T20:14:39Z"
+    },
+    {
+      "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
       "publisher": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/03/millennium-added-1b-to-broadcom-while-dalio-cut-marvell-again-why-hedge-funds-favor-broadcoms-scale/",
-      "published_at": "2026-12-03T13:45:46Z"
+      "url": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/",
+      "published_at": "2026-12-03T20:11:29Z"
     },
     {
-      "title": "Update: Market Chatter: Meta Nearing Deal to Rent AI Chips from Google-Blackstone Venture",
-      "publisher": "MT Newswires",
-      "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-meta-nearing-deal-134320555.html",
-      "published_at": "2026-12-03T13:43:20Z"
-    },
-    {
-      "title": "Shots Fired: Jim Chanos Says Tesla’s FSD Is “Still at Level 2” After 12 Years",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/jim-chanos-tesla-fsd-level-2-robotaxi-valuation?ref=yahoofinance&tlnk=yf-261203-48375g4j",
-      "published_at": "2026-12-03T13:32:40Z"
-    },
-    {
-      "title": "Gold and Silver Climb Amid Crypto Chaos: Are They the Safest Bets Now?",
-      "publisher": "BeInCrypto",
-      "url": "https://beincrypto.com/gold-silver-surge-market-turbulence-safe-havens/",
-      "published_at": "2026-12-03T13:26:41Z"
-    },
-    {
-      "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
-      "publisher": "The Wall Street Journal",
-      "url": "https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-03T13:22:00Z"
+      "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
+      "published_at": "2026-12-03T20:11:23Z"
     }
   ],
   "AMZN": [
     {
-      "title": "Why Jeff Bezos gave his AI away for free",
+      "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
       "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/why-jeff-bezos-gave-ai-120000543.html",
-      "published_at": "2026-12-03T12:00:00Z"
+      "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
+      "published_at": "2026-12-03T20:11:23Z"
     },
     {
-      "title": "Jensen Huang returns to offense ahead of his Senate testimony",
+      "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
       "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
-      "published_at": "2026-12-02T22:16:27Z"
+      "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
+      "published_at": "2026-12-03T16:33:17Z"
     },
     {
-      "title": "Bitcoin Dives, Cryptocurrency Stocks Jump As AI Sparks Rush To Encryption Upgrades",
-      "publisher": "Investor's Business Daily",
-      "url": "https://www.investors.com/news/technology/bitcoin-dives-cryptocurrency-stocks-tech-giants-government-post-quantum-encryption-artificial-intelligence/?src=A00220&yptr=yahoo",
-      "published_at": "2026-12-03T13:48:41Z"
+      "title": "Why AWS, not Prime packages, could power Amazon stock in 2027",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/why-aws-not-prime-packages-could-power-amazon-stock-in-2027-155804357.html",
+      "published_at": "2026-12-03T15:58:04Z"
     },
     {
-      "title": "Shots Fired: Jim Chanos Says Tesla’s FSD Is “Still at Level 2” After 12 Years",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/jim-chanos-tesla-fsd-level-2-robotaxi-valuation?ref=yahoofinance&tlnk=yf-261203-48375g4j",
-      "published_at": "2026-12-03T13:32:40Z"
+      "title": "What to know about Amazon's new open-source AI model 'Ergo'",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/what-to-know-about-amazons-new-open-source-ai-model-ergo-142806789.html",
+      "published_at": "2026-12-03T14:28:06Z"
     },
     {
-      "title": "AWS CEO: Meta’s Muse Runs on “Tens of Millions of Graviton Cores.” Amazon Wins Either Way",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/aws-graviton-meta-muse-agent-amazon-cloud-revenue?ref=yahoofinance&tlnk=yf-261203-cmm3qh52",
-      "published_at": "2026-12-03T13:28:12Z"
+      "title": "Why Amazon, Nvidia, and Google are giving away AI models for free",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/why-amazon-nvidia-and-google-are-giving-away-ai-models-for-free-142305921.html",
+      "published_at": "2026-12-03T14:23:05Z"
     }
   ],
   "META": [
     {
-      "title": "Millennium Added $1B+ to Broadcom While Dalio Cut Marvell Again—Why Hedge Funds Favor Broadcom’s Scale",
-      "publisher": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/03/millennium-added-1b-to-broadcom-while-dalio-cut-marvell-again-why-hedge-funds-favor-broadcoms-scale/",
-      "published_at": "2026-12-03T13:45:46Z"
+      "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
+      "published_at": "2026-12-03T20:11:23Z"
     },
     {
-      "title": "Update: Market Chatter: Meta Nearing Deal to Rent AI Chips from Google-Blackstone Venture",
-      "publisher": "MT Newswires",
-      "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-meta-nearing-deal-134320555.html",
-      "published_at": "2026-12-03T13:43:20Z"
+      "title": "Meta considers smartphone and 'constellation' of other AI devices",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html",
+      "published_at": "2026-12-03T18:57:35Z"
     },
     {
-      "title": "AWS CEO: Meta’s Muse Runs on “Tens of Millions of Graviton Cores.” Amazon Wins Either Way",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/aws-graviton-meta-muse-agent-amazon-cloud-revenue?ref=yahoofinance&tlnk=yf-261203-cmm3qh52",
-      "published_at": "2026-12-03T13:28:12Z"
+      "title": "Market Sell-Off: 2 Consumer Tech Giants Trading Below 20 Times Forward Earnings",
+      "publisher": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/03/market-sell-off-2-consumer-tech-giants-trading-below-20-times-forward-earnings/",
+      "published_at": "2026-12-03T20:50:02Z"
     },
     {
-      "title": "5 Big Funds Bought Starbucks Last Quarter, While 6 Sold. Who’s Right?",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/starbucks-stock-funds-bought-sold-13f-whos-right?ref=yahoofinance&tlnk=yf-261203-hcjrq8j8",
-      "published_at": "2026-12-03T13:27:33Z"
+      "title": "This Jeff Bezos Quote Shows Why Agentic AI Shopping Is Taking Off. Which Stocks Will Win?",
+      "publisher": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/03/this-jeff-bezos-quote-shows-why-agentic-ai-shopping-is-taking-off-which-stocks-will-win/",
+      "published_at": "2026-12-03T19:50:02Z"
     },
     {
-      "title": "How Much Would You Need to Invest in AMD to Generate $1,000 a Month?",
-      "publisher": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/03/how-much-would-you-need-to-invest-in-amd-to-generate-1000-a-month/",
-      "published_at": "2026-12-03T13:04:48Z"
+      "title": "BofA calls MongoDB stock 'good but not good enough' after beat",
+      "publisher": "TheStreet",
+      "url": "https://www.thestreet.com/investing/bofa-mongodb-stock-good-not-good-enough",
+      "published_at": "2026-12-03T19:37:27Z"
     }
   ],
   "TSLA": [
     {
-      "title": "Surprise! The 2027 SUV of the Year Is Electric -- and It's Not a Tesla",
-      "publisher": "Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/03/surprise-the-2027-suv-of-the-year-is-electric-and-it-s-not-a-tesla/",
-      "published_at": "2026-12-03T13:46:02Z"
+      "title": "Tesla and SpaceX could merge by Christmas: Report",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/tesla-and-spacex-could-merge-by-christmas-report-163813606.html",
+      "published_at": "2026-12-03T16:38:13Z"
     },
     {
-      "title": "Tesla Forgets Its Memory Chip. Elon Musk Scraps Plans For New AI4.5 Chip.",
+      "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
+      "published_at": "2026-12-03T16:33:17Z"
+    },
+    {
+      "title": "Subaru, BMW top Consumer Reports' auto brands again; Tesla notches best-ever finish",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/article/subaru-bmw-top-consumer-reports-auto-brands-again-tesla-notches-best-ever-finish-150000734.html",
+      "published_at": "2026-12-03T15:00:00Z"
+    },
+    {
+      "title": "Tesla shareholder meeting: Will Elon Musk discuss SpaceX merger?",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/tesla-shareholder-meeting-will-elon-musk-discuss-spacex-merger-144132288.html",
+      "published_at": "2026-12-03T14:41:32Z"
+    },
+    {
+      "title": "Tesla's Truck Rivals Are Surging, Breaking Out While Semi Ramps Up",
       "publisher": "Investor's Business Daily",
-      "url": "https://www.investors.com/news/tesla-ai-chip-elon-musk-sk-hynix-sandisk-micron/?src=A00220&yptr=yahoo",
-      "published_at": "2026-12-03T13:39:14Z"
-    },
-    {
-      "title": "How Much Should One Number Worry Tesla Stock Holders?",
-      "publisher": "Trefis",
-      "url": "https://www.trefis.com/stock/tsla/articles/630957/how-much-should-one-number-worry-tesla-stock-holders/2026-12-03",
-      "published_at": "2026-12-03T13:34:55Z"
-    },
-    {
-      "title": "Shots Fired: Jim Chanos Says Tesla’s FSD Is “Still at Level 2” After 12 Years",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/jim-chanos-tesla-fsd-level-2-robotaxi-valuation?ref=yahoofinance&tlnk=yf-261203-48375g4j",
-      "published_at": "2026-12-03T13:32:40Z"
-    },
-    {
-      "title": "Cathie Wood Sells $3.4 Million of Tesla and Buys $3.4 Million of SpaceX as Musk’s Two Companies Weigh a Merger",
-      "publisher": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/03/cathie-wood-sells-3-4-million-of-tesla-and-buys-3-4-million-of-spacex-as-musks-two-companies-weigh-a-merger/",
-      "published_at": "2026-12-03T13:26:19Z"
+      "url": "https://www.investors.com/news/truck-stocks-surge-allison-breakout-strong-november-orders-tesla-semi/?src=A00220&yptr=yahoo",
+      "published_at": "2026-12-03T21:08:53Z"
     }
   ],
   "AVGO": [
     {
-      "title": "Jensen Huang returns to offense ahead of his Senate testimony",
+      "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
       "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
-      "published_at": "2026-12-02T22:16:27Z"
+      "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
+      "published_at": "2026-12-03T20:11:23Z"
     },
     {
-      "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
-      "publisher": "Investing.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-shuffles-chip-ratings-micron-135916467.html",
-      "published_at": "2026-12-03T13:59:16Z"
-    },
-    {
-      "title": "The Gap Between Nvidia and Its Competitors Is Getting Harder to Ignore",
+      "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?",
       "publisher": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/03/the-gap-between-nvidia-and-its-competitors-is-getting-harder-to-ignore/",
-      "published_at": "2026-12-03T13:47:16Z"
+      "url": "https://247wallst.com/investing/2026/12/03/taiwan-semiconductor-is-up-24-this-year-can-tsm-stock-hit-wall-streets-590-target-by-2028/",
+      "published_at": "2026-12-03T19:12:44Z"
     },
     {
-      "title": "Millennium Added $1B+ to Broadcom While Dalio Cut Marvell Again—Why Hedge Funds Favor Broadcom’s Scale",
-      "publisher": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/03/millennium-added-1b-to-broadcom-while-dalio-cut-marvell-again-why-hedge-funds-favor-broadcoms-scale/",
-      "published_at": "2026-12-03T13:45:46Z"
-    },
-    {
-      "title": "Is Broadcom Stock a Buy Before Its Dec. 9 Earnings Report?",
+      "title": "Broadcom vs. NVIDIA: One AI Giant May Offer Investors a Better Opportunity Heading Into 2027",
       "publisher": "Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/03/is-broadcom-stock-a-buy-before-its-dec-9-earnings-report/",
-      "published_at": "2026-12-03T13:41:01Z"
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/03/broadcom-vs-nvidia-one-ai-giant-may-offer-investors-a-better-opportunity-heading-into-2027/",
+      "published_at": "2026-12-03T18:12:17Z"
+    },
+    {
+      "title": "Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-ahead-of-jensen-huangs-testimony-before-congress-143542251.html",
+      "published_at": "2026-12-03T13:00:03Z"
+    },
+    {
+      "title": "Broadcom Promised $21.7 Billion in AI Sales. December 9 Will Show If Google Worries Were Overdone",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/broadcom-promised-21-7-billion-in-ai-sales-december-9-will-show-if-google-worries-were-overdone?ref=yahoofinance&tlnk=yf-261203-jxw34v8r",
+      "published_at": "2026-12-03T16:20:37Z"
     }
   ],
   "AMD": [
     {
-      "title": "Jensen Huang returns to offense ahead of his Senate testimony",
+      "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
       "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
-      "published_at": "2026-12-02T22:16:27Z"
+      "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
+      "published_at": "2026-12-03T20:11:23Z"
     },
     {
-      "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
-      "publisher": "Investing.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-shuffles-chip-ratings-micron-135916467.html",
-      "published_at": "2026-12-03T13:59:16Z"
+      "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
+      "publisher": "Reuters",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
+      "published_at": "2026-12-03T21:00:30Z"
     },
     {
-      "title": "The Gap Between Nvidia and Its Competitors Is Getting Harder to Ignore",
-      "publisher": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/03/the-gap-between-nvidia-and-its-competitors-is-getting-harder-to-ignore/",
-      "published_at": "2026-12-03T13:47:16Z"
+      "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html",
+      "published_at": "2026-12-03T19:08:25Z"
     },
     {
-      "title": "Jensen Huang Promises to Be “a Better CEO the Second Time Around.” A DOJ Subpoena Keeps Nvidia’s Discount in Place",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/nvidia-doj-subpoena-jensen-huang-ceo-return-valuation?ref=yahoofinance&tlnk=yf-261203-8wjfcfv8",
-      "published_at": "2026-12-03T13:31:53Z"
+      "title": "Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/key-takeaways-from-nvidia-ceo-jensen-huangs-day-on-capitol-hill-185111735.html",
+      "published_at": "2026-12-03T18:51:11Z"
     },
     {
-      "title": "AWS CEO: Meta’s Muse Runs on “Tens of Millions of Graviton Cores.” Amazon Wins Either Way",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/aws-graviton-meta-muse-agent-amazon-cloud-revenue?ref=yahoofinance&tlnk=yf-261203-cmm3qh52",
-      "published_at": "2026-12-03T13:28:12Z"
+      "title": "⚡Flash Heard: Encryption Worries Drive a Rally for Defenders",
+      "publisher": "The Wall Street Journal",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/-flash-heard-encryption-worries-drive-a-rally-for-defenders-DHDXcjIkbtDxzBpRAHKh?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-03T18:15:08Z"
     }
   ],
   "NFLX": [
+    {
+      "title": "Market Sell-Off: 2 Consumer Tech Giants Trading Below 20 Times Forward Earnings",
+      "publisher": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/03/market-sell-off-2-consumer-tech-giants-trading-below-20-times-forward-earnings/",
+      "published_at": "2026-12-03T20:50:02Z"
+    },
+    {
+      "title": "Netflix Has Crashed Before. Here’s What Buyers Got After the 2022 Collapse.",
+      "publisher": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/03/netflix-has-crashed-before-heres-what-buyers-got-after-the-2022-collapse/",
+      "published_at": "2026-12-03T15:20:25Z"
+    },
+    {
+      "title": "Netflix Spent a Record $4.8 Billion on Its Own Stock. Its Ad Forecast Just Shrank by $300 Million",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/netflix-spent-a-record-4-8-billion-on-its-own-stock-its-ad-forecast-just-shrank-by-300-million?ref=yahoofinance&tlnk=yf-261203-c5rr6q7c",
+      "published_at": "2026-12-03T11:44:09Z"
+    },
     {
       "title": "Trump Says Legislation to Bring Back Film Production Is “Moving Along Quickly.” Netflix Just Bought an LA Lot",
       "publisher": "TIKR",
@@ -299,27 +317,27 @@
       "publisher": "Motley Fool",
       "url": "https://www.fool.com/investing/2026/12/02/is-netflix-stock-a-buy-with-disney-closing-in-on-its-market-value/",
       "published_at": "2026-12-03T03:27:01Z"
-    },
-    {
-      "title": "Disney Is Now “Just 10% Away” From Netflix’s Market Cap as Streaming Profit Nearly Doubles",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/disney-is-now-just-10-away-from-netflixs-market-cap-as-streaming-profit-nearly-doubles?ref=yahoofinance&tlnk=yf-261203-r4m45mrx",
-      "published_at": "2026-12-03T01:13:13Z"
-    },
-    {
-      "title": "Netflix Is One of Three Final Bidders for the World Cup. FIFA Wants $2 Billion for 2030",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/netflix-is-one-of-three-final-bidders-for-the-world-cup-fifa-wants-2-billion-for-2030?ref=yahoofinance&tlnk=yf-261202-4fchx9x6",
-      "published_at": "2026-12-02T20:35:16Z"
-    },
-    {
-      "title": "Netflix Paid About $75 a Share for Its Own Stock Last Quarter. Should You Buy It Near $60?",
-      "publisher": "Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/02/netflix-paid-75-for-own-stock-should-you-buy-it-near-60/",
-      "published_at": "2026-12-02T20:28:12Z"
     }
   ],
   "CRM": [
+    {
+      "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
+      "published_at": "2026-12-03T16:33:17Z"
+    },
+    {
+      "title": "While Salesforce plummets, Snowflake is 'clearly benefiting' from AI: Q3 earnings",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/while-salesforce-plummets-snowflake-is-clearly-benefiting-from-ai-q3-earnings-151106888.html",
+      "published_at": "2026-12-03T15:11:06Z"
+    },
+    {
+      "title": "Salesforce stock slides as outlook renews AI competition fears",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/salesforce-stock-slides-as-outlook-renews-ai-competition-fears-141240744.html",
+      "published_at": "2026-12-03T14:12:40Z"
+    },
     {
       "title": "Salesforce stock falls sharply after Q4 revenue, profit guidance miss estimates",
       "publisher": "Yahoo Finance",
@@ -327,156 +345,138 @@
       "published_at": "2026-12-02T21:16:29Z"
     },
     {
-      "title": "Stock Market Today: Dow Skids As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)",
+      "title": "Stock Market Today: Dow Slips As Nasdaq Rebounds; Encryption Fears Spread To Big Banks (Live Coverage)",
       "publisher": "Investor's Business Daily",
       "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-bitcoin-dives-cybersecurity-nvidia-jensen-huang-senate-hearing/?src=A00220&yptr=yahoo",
-      "published_at": "2026-12-03T13:52:31Z"
-    },
-    {
-      "title": "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
-      "publisher": "Investor's Business Daily",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-salesforce-snowflake-earnings-movers-nvidia-ceo-jensen-huang-faces-senate-hearing/?src=A00220&yptr=yahoo",
-      "published_at": "2026-12-03T13:19:56Z"
-    },
-    {
-      "title": "Sam Altman Showed Up on Salesforce’s Earnings Call. CRM Stock Still Sank 10%",
-      "publisher": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/03/sam-altman-showed-up-on-salesforces-earnings-call-crm-stock-still-sank-10/",
-      "published_at": "2026-12-03T12:57:14Z"
-    },
-    {
-      "title": "Salesforce Guidance Revives Debate Over Organic Growth Amid Acquisitions",
-      "publisher": "Investor's Business Daily",
-      "url": "https://www.investors.com/news/technology/salesforce-stock-earnings-crm-q32026-news/?src=A00220&yptr=yahoo",
-      "published_at": "2026-12-03T12:55:01Z"
+      "published_at": "2026-12-03T20:23:42Z"
     }
   ],
   "ORCL": [
     {
-      "title": "Oracle’s Revenue “Has Been Flat for 15 Years” After Inflation, Says Ed Zitron. Now It’s Backing OpenAI",
+      "title": "Snowflake Admits It: “AI Margins Are Lower.” The Microsoft Contract Is Great News, But It Can’t Save Snowflake From a Less-Profitable Future",
       "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/oracle-revenue-flat-15-years-ed-zitron-openai?ref=yahoofinance&tlnk=yf-261203-r22mmx4j",
-      "published_at": "2026-12-03T13:31:15Z"
+      "url": "https://www.tikr.com/blog/snowflake-admits-it-ai-margins-are-lower-the-microsoft-contract-is-great-news-but-it-cant-save-snowflake-from-a-less-profitable-future?ref=yahoofinance&tlnk=yf-261203-jh3gpr3q",
+      "published_at": "2026-12-03T20:35:40Z"
     },
     {
-      "title": "Prediction: This Is What Will Happen to Oracle Stock in December",
-      "publisher": "Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/03/prediction-this-is-what-will-happen-to-oracle-stock-in-december/",
-      "published_at": "2026-12-03T13:24:02Z"
+      "title": "Cloudflare CEO’s Ominous Cryptography Tweet Nukes Bitcoin",
+      "publisher": "Moby",
+      "url": "https://app.moby.co/home/news/news-cloudflare-ceos-ominous-cryptography-tweet-nukes-bitcoin?utm_source=yahoo_finance&utm_medium=rss",
+      "published_at": "2026-12-03T19:34:47Z"
     },
     {
-      "title": "Oracle (ORCL) Joins Push For Faster Post Quantum Encryption Adoption",
-      "publisher": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/oracle-orcl-joins-push-faster-130950900.html",
-      "published_at": "2026-12-03T13:09:50Z"
+      "title": "Quantum warning sends Bitcoin to $52K",
+      "publisher": "CoinDesk",
+      "url": "http://videos.coindesk.com/previews/MZP1ak46",
+      "published_at": "2026-12-03T18:34:46Z"
     },
     {
-      "title": "How Much Would You Need to Invest in AMD to Generate $1,000 a Month?",
+      "title": "Nebius Surges 10%, CoreWeave Gains 6% After Dylan Patel Says They’ve ‘Struck Gold’; IREN Rises 3%",
       "publisher": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/03/how-much-would-you-need-to-invest-in-amd-to-generate-1000-a-month/",
-      "published_at": "2026-12-03T13:04:48Z"
+      "url": "https://247wallst.com/investing/2026/12/03/nebius-surges-10-coreweave-gains-6-after-dylan-patel-says-theyve-struck-gold-iren-rises-3/",
+      "published_at": "2026-12-03T16:57:06Z"
     },
     {
-      "title": "Oracle to Face Bondholders Who Say It Hid Its OpenAI Risk",
-      "publisher": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/03/oracle-to-face-bondholders-who-say-it-hid-its-openai-risk/",
-      "published_at": "2026-12-03T12:38:32Z"
+      "title": "Top Midday Stories: Major Tech Firms Back US Push for Post-Quantum Cybersecurity; Meta Faces EU Scrutiny Over Failure to Address Scam Ads",
+      "publisher": "MT Newswires",
+      "url": "https://finance.yahoo.com/technology/articles/top-midday-stories-major-tech-165453238.html",
+      "published_at": "2026-12-03T16:54:53Z"
     }
   ],
   "ADBE": [
     {
-      "title": "Adobe vs. Arista Networks: Adobe Had Higher Revenue in 8 of 8 Quarters",
-      "publisher": "Motley Fool",
-      "url": "https://www.fool.com/coverage/charts/2026/12/02/adobe-vs-arista-networks-adobe-had-higher-revenue-in-8-of-8-quarters/",
-      "published_at": "2026-12-02T23:16:47Z"
-    },
-    {
-      "title": "Descartes Systems (DSGX) Misses Q3 Earnings Estimates",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/descartes-systems-dsgx-misses-q3-221502922.html",
-      "published_at": "2026-12-02T22:15:02Z"
-    },
-    {
-      "title": "Every Homebuyer Signs With DocuSign—Now Profit Is Set to Jump 222%",
-      "publisher": "Investing.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/every-homebuyer-signs-docusign-now-201312155.html",
-      "published_at": "2026-12-02T20:13:12Z"
-    },
-    {
-      "title": "Shopify Merchants “Smashed Records” With $18.1 Billion in Black Friday Weekend Sales",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/shopify-merchants-smashed-records-with-18-1-billion-in-black-friday-weekend-sales?ref=yahoofinance&tlnk=yf-261202-jgm8x299",
-      "published_at": "2026-12-02T16:50:42Z"
-    },
-    {
-      "title": "What Are Adobe Stock Bears Missing?",
+      "title": "How Far Could Adobe Stock Move By December 2027?",
       "publisher": "Trefis",
-      "url": "https://www.trefis.com/stock/adbe/articles/630563/what-are-adobe-stock-bears-missing/2026-12-02",
-      "published_at": "2026-12-02T16:39:21Z"
+      "url": "https://www.trefis.com/stock/adbe/articles/630941/how-far-could-adobe-stock-move-by-december-2027/2026-12-03",
+      "published_at": "2026-12-03T18:48:25Z"
+    },
+    {
+      "title": "Adobe Needs to Show Product Adoption Can Drive Revenue Acceleration, Oppenheimer Says",
+      "publisher": "MT Newswires",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-needs-show-product-adoption-182235774.html",
+      "published_at": "2026-12-03T18:22:35Z"
+    },
+    {
+      "title": "Adobe Systems vs. Axon Enterprise: Which Stock Is a Better Buy for 2027?",
+      "publisher": "Motley Fool",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/03/adobe-systems-vs-axon-enterprise-which-stock-is-a-better-buy-for-2027/",
+      "published_at": "2026-12-03T18:01:01Z"
+    },
+    {
+      "title": "Adobe Q4 Results Seen Matching Consensus as Investors Focus on 2027 Outlook, RBC Says",
+      "publisher": "MT Newswires",
+      "url": "https://finance.yahoo.com/technology/ai/articles/adobe-q4-results-seen-matching-164237085.html",
+      "published_at": "2026-12-03T16:42:37Z"
+    },
+    {
+      "title": "Michael Burry Is Betting Against Warren Buffett’s Favorite Stocks. It’s No Longer Just the AI Bubble He’s Targeting.",
+      "publisher": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/",
+      "published_at": "2026-12-03T16:32:18Z"
     }
   ],
   "COST": [
     {
-      "title": "Dollar General (DG) Surpasses Q3 Earnings Estimates",
+      "title": "Costco is cashing in on Americans' fear of an AI-fueled power-grid catastrophe",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/article/costco-is-cashing-in-on-americans-fear-of-an-ai-fueled-power-grid-catastrophe-154853822.html",
+      "published_at": "2026-12-03T15:48:53Z"
+    },
+    {
+      "title": "Costco sales growth accelerates as Bank of America raises earnings forecasts",
+      "publisher": "Proactive",
+      "url": "https://www.proactiveinvestors.com/companies/news/1102940/costco-sales-growth-accelerates-as-bank-of-america-raises-earnings-forecasts-1102940.html",
+      "published_at": "2026-12-03T19:59:00Z"
+    },
+    {
+      "title": "A new crypto winter: bitcoin plunges on AI encryption fears",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/a-new-crypto-winter-bitcoin-plunges-on-ai-encryption-fears-171731597.html",
+      "published_at": "2026-12-03T17:17:31Z"
+    },
+    {
+      "title": "Costco's November Sales Surge as Its Value Strategy Pays Off",
       "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dollar-general-dg-surpasses-q3-120502814.html",
-      "published_at": "2026-12-03T12:05:02Z"
+      "url": "https://finance.yahoo.com/markets/stocks/articles/costcos-november-sales-surge-value-171200603.html",
+      "published_at": "2026-12-03T17:12:00Z"
     },
     {
-      "title": "MAMA to Report Q3 Earnings: What to Expect From the Stock?",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/mama-report-q3-earnings-expect-112200493.html",
-      "published_at": "2026-12-03T11:22:00Z"
-    },
-    {
-      "title": "Michael Burry Is Shorting Coca-Cola on Expectation of “Measly Returns.” Its Price/Mix Growth Is Already Slowing",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/michael-burry-is-shorting-coca-cola-on-expectation-of-measly-returns-its-price-mix-growth-is-already-slowing?ref=yahoofinance&tlnk=yf-261203-m5r9vvp5",
-      "published_at": "2026-12-03T06:16:28Z"
-    },
-    {
-      "title": "Costco Is Sending Shareholders $13.3 Billion on December 4, Using 62% of Its Cash Pile for a $30 Check. Here Is What 100 to 500 Shares Earn.",
+      "title": "Michael Burry Is Betting Against Warren Buffett’s Favorite Stocks. It’s No Longer Just the AI Bubble He’s Targeting.",
       "publisher": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/02/costco-is-sending-shareholders-13-3-billion-on-december-4-using-62-of-its-cash-pile-for-a-30-check-here-is-what-100-to-500-shares-earn/",
-      "published_at": "2026-12-02T21:06:14Z"
-    },
-    {
-      "title": "Tech Stocks Are the Real Bargains Now. They’re Cheaper Than During the Dot-Com Bust.",
-      "publisher": "Barrons.com",
-      "url": "https://www.barrons.com/articles/walmart-tech-consumer-staples-ee6933d4?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-02T21:02:00Z"
+      "url": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/",
+      "published_at": "2026-12-03T16:32:18Z"
     }
   ],
   "JPM": [
     {
-      "title": "J.P. Morgan Top Picks for 2027 Are Chip Equipment Makers Seen as Safe Havens",
-      "publisher": "Investing.com",
-      "url": "https://finance.yahoo.com/technology/articles/j-p-morgan-top-picks-132149752.html",
-      "published_at": "2026-12-03T13:21:49Z"
+      "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
+      "published_at": "2026-12-03T16:33:17Z"
     },
     {
-      "title": "How JPMorgan Chase Would Fare in a Recession, Based on Its 2026 Fed Stress Test",
-      "publisher": "Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/03/how-jpmorgan-chase-would-fare-in-a-recession-based-on-its-2026-fed-stress-test/",
-      "published_at": "2026-12-03T13:20:02Z"
+      "title": "JPMorgan Chase (JPM) Hit By Cyber Incident That Delayed Payments And Disrupted Banking",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-chase-jpm-hit-cyber-190819677.html",
+      "published_at": "2026-12-03T19:08:19Z"
     },
     {
-      "title": "AstraZeneca tops JPMorgan's pharma picks as $20 billion drug pipeline offers growth potential",
-      "publisher": "Proactive",
-      "url": "https://www.proactiveinvestors.com/companies/news/1102900/astrazeneca-tops-jpmorgan-s-pharma-picks-as-20-billion-drug-pipeline-offers-growth-potential-1102900.html",
-      "published_at": "2026-12-03T12:00:00Z"
+      "title": "Anthropic Stock (ANT) Pops 5% Before the Bell, Chasing New All-Time High",
+      "publisher": "TipRanks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-pops-5-183849440.html",
+      "published_at": "2026-12-03T18:38:49Z"
     },
     {
-      "title": "J.P. Morgan cuts Schindler view as valuation prices in defensive growth",
-      "publisher": "Investing.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/j-p-morgan-cuts-schindler-115956324.html",
-      "published_at": "2026-12-03T11:59:56Z"
+      "title": "Health Care Roundup: Market Talk",
+      "publisher": "The Wall Street Journal",
+      "url": "https://www.wsj.com/business/health-care-roundup-market-talk-23fb50d7?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-03T17:32:00Z"
     },
     {
-      "title": "U.S. Regulators Move to Ease Venture-Capital Investing for Banks",
-      "publisher": "Barrons.com",
-      "url": "https://www.barrons.com/articles/banks-venture-capital-investing-regulators-7bdd2c40?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-02T23:38:00Z"
+      "title": "JPMorgan Signals Qualtrics Loan to Stay ‘Hung’ After Low Bids",
+      "publisher": "Bloomberg",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-signals-qualtrics-loan-stay-164146813.html",
+      "published_at": "2026-12-03T16:41:46Z"
     }
   ]
 }
