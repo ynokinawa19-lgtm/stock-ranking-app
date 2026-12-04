@@ -1,6 +1,12 @@
 {
   "7203.T": [
     {
+      "title": "Tesla's UK Car Registrations Surge 37.5% While Ford Declines 33.6% in November",
+      "publisher": "MT Newswires",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-apos-uk-car-registrations-111913583.html",
+      "published_at": "2026-12-04T11:19:13Z"
+    },
+    {
       "title": "1 Major Milestone Could Change Everything for Joby Aviation",
       "publisher": "24/7 Wall St.",
       "url": "https://247wallst.com/investing/2026/12/03/1-major-milestone-could-change-everything-for-joby-aviation/",
@@ -23,12 +29,6 @@
       "publisher": "TIKR",
       "url": "https://www.tikr.com/blog/ford-sinks-5-on-deadly-carbon-monoxide-recall-of-704000-suvs-weaker-november-sales?ref=yahoofinance&tlnk=yf-261202-x3pg2f5v",
       "published_at": "2026-12-02T20:05:25Z"
-    },
-    {
-      "title": "Plan to Curb Emissions From Shipping Is Delayed, Again",
-      "publisher": "The Wall Street Journal",
-      "url": "https://www.wsj.com/logistics-report/plan-to-curb-emissions-from-shipping-is-delayed-again-5445387c?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-02T11:51:00Z"
     }
   ],
   "6758.T": [
@@ -65,37 +65,43 @@
   ],
   "9984.T": [
     {
-      "title": "Stocks struggle as cyber and AI fears hit sentiment ahead of payrolls data",
-      "publisher": "Reuters",
-      "url": "https://finance.yahoo.com/markets/articles/asian-shares-rise-tech-rally-022321528.html",
-      "published_at": "2026-12-04T10:21:56Z"
+      "title": "Nvidia Shares Lead Renewed Slide in Tech Shares",
+      "publisher": "The Wall Street Journal",
+      "url": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505",
+      "published_at": "2026-12-04T19:41:00Z"
     },
     {
-      "title": "Tech stocks plunge as OpenAI’s growth falters",
-      "publisher": "The Telegraph",
-      "url": "https://uk.finance.yahoo.com/news/tech-stocks-plunge-openai-growth-091622949.html",
-      "published_at": "2026-12-04T09:16:22Z"
+      "title": "Nvidia Shares Lead Renewed Slide in Tech Shares",
+      "publisher": "The Wall Street Journal",
+      "url": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-04T19:41:00Z"
     },
     {
-      "title": "Morning Bid: From AI jitters to crypto nerves",
-      "publisher": "Reuters",
-      "url": "https://finance.yahoo.com/markets/articles/morning-bid-ai-jitters-crypto-053517060.html",
-      "published_at": "2026-12-04T05:35:17Z"
+      "title": "SoftBank Group Stocks Fall 7.04% as OpenAI Revenue Report Hits a Top Backer",
+      "publisher": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-group-stocks-fall-7-182930744.html",
+      "published_at": "2026-12-04T18:29:30Z"
     },
     {
-      "title": "A Stark Warning: The “AI Debt Crisis Is Getting Worse.” Here’s Who Falls First.",
+      "title": "Arm Sinks 9% as OpenAI’s Revenue Stalls Near $50 Billion, Nearly 20% Below Target",
       "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/a-stark-warning-the-ai-debt-crisis-is-getting-worse-heres-who-falls-first?ref=yahoofinance&tlnk=yf-261203-mc8j3w32",
-      "published_at": "2026-12-03T21:29:41Z"
+      "url": "https://www.tikr.com/blog/arm-sinks-9-as-openais-revenue-stalls-near-50-billion-nearly-20-below-target?ref=yahoofinance&tlnk=yf-261204-mwhp4hff",
+      "published_at": "2026-12-04T17:13:41Z"
     },
     {
-      "title": "Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain",
-      "publisher": "Investing.com",
-      "url": "https://finance.yahoo.com/technology/ai/articles/hunterbrook-bear-cave-allege-softbank-190246951.html",
-      "published_at": "2026-12-03T19:02:46Z"
+      "title": "GE Vernova stuns Wall Street with an ambitious $250 billion forecast",
+      "publisher": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/energy/articles/ge-vernova-stuns-wall-street-160547959.html",
+      "published_at": "2026-12-04T16:05:47Z"
     }
   ],
   "8306.T": [
+    {
+      "title": "CoreWeave's $4.3 billion financing deal reveals a surprising shift in investor demand",
+      "publisher": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/technology/ai/articles/coreweaves-4-3-billion-financing-160058971.html",
+      "published_at": "2026-12-04T16:00:58Z"
+    },
     {
       "title": "CoreWeave’s $4.3B Loan Offering Is Getting Enough Takers, Helping Reduce Its Financing Cost",
       "publisher": "Stocktwits",
@@ -119,15 +125,15 @@
       "publisher": "MT Newswires",
       "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-coreweave-raise-4-152647684.html",
       "published_at": "2026-12-02T15:26:47Z"
-    },
-    {
-      "title": "MUFG Expects Modest Canadian Dollar Gains in 2027 Amid Economic Weakness, US Trade Uncertainty",
-      "publisher": "MT Newswires",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/mufg-expects-modest-canadian-dollar-160023914.html",
-      "published_at": "2026-12-01T16:00:23Z"
     }
   ],
   "6501.T": [
+    {
+      "title": "Toilus, Hritachi and Wajax sign mining fleet deal for Québec project",
+      "publisher": "Mining Technology",
+      "url": "https://www.mining-technology.com/news/toilus-hritachi-wajax-mining-fleet-deal/",
+      "published_at": "2026-12-04T13:01:33Z"
+    },
     {
       "title": "Is Hitachi (HTHIY) Outperforming Other Conglomerates Stocks This Year?",
       "publisher": "Zacks",
@@ -151,12 +157,6 @@
       "publisher": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/hthiy-vs-itt-stock-value-154002522.html",
       "published_at": "2026-11-30T15:40:02Z"
-    },
-    {
-      "title": "Hitachi (HTHIY) is an Incredible Growth Stock: 3 Reasons Why",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/hitachi-hthiy-incredible-growth-stock-164502075.html",
-      "published_at": "2026-11-19T16:45:02Z"
     }
   ],
   "9432.T": [
@@ -193,10 +193,10 @@
   ],
   "6098.T": [
     {
-      "title": "Reasons to Be Bullish on Japan—and Where to Invest Now",
+      "title": "Japan Has a Lot of Value, This Fund Manager Says. Where He’s Investing.",
       "publisher": "Barrons.com",
-      "url": "https://www.barrons.com/articles/japanand-stocks-53625eee?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-03T10:00:00Z"
+      "url": "https://www.barrons.com/articles/japan-stocks-53625eee?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-04T16:09:00Z"
     },
     {
       "title": "Recruit Holdings profit jumps as Indeed monetisation boosts first-half earnings",
