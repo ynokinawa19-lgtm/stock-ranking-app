@@ -33,6 +33,12 @@
   ],
   "6758.T": [
     {
+      "title": "Sony struggles to meet customer demand for a popular product",
+      "publisher": "TheStreet",
+      "url": "https://www.thestreet.com/retail/sony-ps5-shortage-holiday-demand",
+      "published_at": "2026-12-09T00:23:28Z"
+    },
+    {
       "title": "SL Green Renews Sony for 580K SF at 11 Madison Avenue",
       "publisher": "CRE Daily",
       "url": "https://www.credaily.com/briefs/sl-green-renews-sony-for-580k-sf-at-11-madison-avenue/",
@@ -55,12 +61,6 @@
       "publisher": "Yahoo Finance Video",
       "url": "https://finance.yahoo.com/video/five-iron-golf-founders-investors-110000075.html",
       "published_at": "2026-12-03T11:00:00Z"
-    },
-    {
-      "title": "Is Jensen Huang Nvidia's biggest risk?",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html",
-      "published_at": "2026-12-01T21:44:35Z"
     }
   ],
   "9984.T": [
@@ -97,6 +97,12 @@
   ],
   "8306.T": [
     {
+      "title": "BoJ poised to raise rates as Japan’s economy shrinks",
+      "publisher": "IntelliNews",
+      "url": "https://www.intellinews.com/boj-poised-to-raise-rates-as-japans-economy-shrinks/",
+      "published_at": "2026-12-09T05:21:18Z"
+    },
+    {
       "title": "CoreWeave's $4.3 billion financing deal reveals a surprising shift in investor demand",
       "publisher": "GuruFocus.com",
       "url": "https://finance.yahoo.com/technology/ai/articles/coreweaves-4-3-billion-financing-160058971.html",
@@ -119,12 +125,6 @@
       "publisher": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-deepen-mufg-alliance-153600489.html",
       "published_at": "2026-12-03T15:36:00Z"
-    },
-    {
-      "title": "Update: Market Chatter: CoreWeave to Raise $4.3 Billion Through Loan Backed by Meta Contract",
-      "publisher": "MT Newswires",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-coreweave-raise-4-152647684.html",
-      "published_at": "2026-12-02T15:26:47Z"
     }
   ],
   "6501.T": [
@@ -257,6 +257,18 @@
   ],
   "8035.T": [
     {
+      "title": "Asian stocks fall despite a rebound in technology shares on Wall Street",
+      "publisher": "Associated Press",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-despite-rebound-043417214.html",
+      "published_at": "2026-12-09T04:34:17Z"
+    },
+    {
+      "title": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
+      "publisher": "Reuters",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-dip-tech-losses-022918521.html",
+      "published_at": "2026-12-09T04:04:55Z"
+    },
+    {
       "title": "SoftBank Group Stocks Jump 7.52% as Tokyo's AI Trade Snaps Back",
       "publisher": "GuruFocus.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-group-stocks-jump-7-184549925.html",
@@ -273,18 +285,6 @@
       "publisher": "Barrons.com",
       "url": "https://www.barrons.com/articles/chip-equipment-makers-stock-839c6bd9?siteid=yhoof2&yptr=yahoo",
       "published_at": "2026-12-07T21:27:00Z"
-    },
-    {
-      "title": "Asian Equities Off Their Highs After Nvidia CEO’s Testimony",
-      "publisher": "The Wall Street Journal",
-      "url": "https://www.wsj.com/finance/stocks/asian-equities-climb-as-ai-optimism-persists-6458d996?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-02T05:23:00Z"
-    },
-    {
-      "title": "Nvidia Fallout Raises China Retaliation Risk. Here’s What to Monitor.",
-      "publisher": "Barrons.com",
-      "url": "https://www.barrons.com/articles/nvidia-fallout-china-retaliation-risk-f8617ebd?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-01T19:09:00Z"
     }
   ],
   "6861.T": [
