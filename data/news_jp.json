@@ -1,10 +1,22 @@
 {
   "7203.T": [
     {
-      "title": "Congress is set to move today toward banning Chinese cars until at least 2042",
+      "title": "House passes a bill to ban Chinese cars until at least 2042",
       "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/congress-is-set-to-move-today-toward-banning-chinese-cars-until-at-least-2042-123735106.html",
+      "url": "https://finance.yahoo.com/markets/article/house-passes-a-bill-to-ban-chinese-cars-until-at-least-2042-223657436.html",
       "published_at": "2026-12-09T11:00:00Z"
+    },
+    {
+      "title": "Bernstein Calls a Memory Peak. Toyota Says “People Are Making Heroic Efforts” for Chips. Good News for Micron",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/bernstein-calls-a-memory-peak-toyota-says-people-are-making-heroic-efforts-for-chips-good-news-for-micron?ref=yahoofinance&tlnk=yf-261209-6p3h2445",
+      "published_at": "2026-12-09T17:20:35Z"
+    },
+    {
+      "title": "US House to consider bill with new China tech curbs amid Nvidia scandal",
+      "publisher": "Reuters",
+      "url": "https://finance.yahoo.com/news/us-house-set-consider-defense-032538327.html",
+      "published_at": "2026-12-09T16:04:46Z"
     },
     {
       "title": "Toyota Motor (TSE:7203) Has Investors Asking A New Question",
@@ -17,18 +29,6 @@
       "publisher": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/did-chip-platform-pause-just-121057373.html",
       "published_at": "2026-12-08T12:10:57Z"
-    },
-    {
-      "title": "Currency, Not the Stocks, Left EFA Holders $118,770 Behind Its Hedged Twin on $300,000 Over Five Years",
-      "publisher": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/etf/2026/12/07/currency-not-the-stocks-left-efa-holders-118770-behind-its-hedged-twin-on-300000-over-five-years/",
-      "published_at": "2026-12-07T23:33:42Z"
-    },
-    {
-      "title": "Toyota Stock and Other Japanese Exporters in Focus as a Weak Yen Lifts Earnings",
-      "publisher": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/toyota-stock-other-japanese-exporters-211146825.html",
-      "published_at": "2026-12-07T21:11:46Z"
     }
   ],
   "6758.T": [
@@ -161,6 +161,12 @@
   ],
   "9432.T": [
     {
+      "title": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html",
+      "published_at": "2026-12-10T01:17:45Z"
+    },
+    {
       "title": "NTT Taps JV Partners to Speed Up Data Center Push",
       "publisher": "Bloomberg",
       "url": "https://finance.yahoo.com/video/ntt-taps-jv-partners-speed-230417370.html",
@@ -183,12 +189,6 @@
       "publisher": "Investor's Business Daily",
       "url": "https://www.investors.com/news/ai-energy-stocks-bloom-vernova-oklo-rally-nvidia-rebound-trade/?src=A00220&yptr=yahoo",
       "published_at": "2026-11-23T21:19:56Z"
-    },
-    {
-      "title": "Apple vs. Broadcom: Comparing Revenue Trends Amid the Artificial Intelligence Boom",
-      "publisher": "Motley Fool",
-      "url": "https://www.fool.com/coverage/charts/2026/11/23/apple-vs-broadcom-comparing-revenue-trends-amid-the-artificial-intelligence-boom/",
-      "published_at": "2026-11-23T20:16:30Z"
     }
   ],
   "6098.T": [
@@ -257,34 +257,34 @@
   ],
   "8035.T": [
     {
+      "title": "Tokyo Electron Stocks Slide 8.03% as Nvidia Filing Doubts Hit Asian Chip Equipment Names",
+      "publisher": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tokyo-electron-stocks-slide-8-192228302.html",
+      "published_at": "2026-12-09T19:22:28Z"
+    },
+    {
+      "title": "Kioxia Stocks Fall 5.68% as Memory Shares Slide Ahead of a 2.2 Trillion Yen Buyback",
+      "publisher": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/kioxia-stocks-fall-5-68-183528622.html",
+      "published_at": "2026-12-09T18:35:28Z"
+    },
+    {
+      "title": "Advantest Stocks Fall 4.55% as Tokyo Chip Selloff Overshadows SEMICON Japan Launches",
+      "publisher": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/advantest-stocks-fall-4-55-174042077.html",
+      "published_at": "2026-12-09T17:40:42Z"
+    },
+    {
       "title": "‘Draconian’ U.S. Rules Aimed at Choking Chinese AI Hit Chip Equipment Stocks",
       "publisher": "The Wall Street Journal",
       "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/-draconian-u-s-rules-aimed-at-choking-chinese-ai-hit-chip-equipment-stocks-Xfeh54BWLuc1pgecU796?siteid=yhoof2&yptr=yahoo",
       "published_at": "2026-12-09T14:41:16Z"
     },
     {
-      "title": "Global stocks steady ahead of Fed, AI jitters persist",
-      "publisher": "Reuters",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-dip-tech-losses-022918521.html",
-      "published_at": "2026-12-09T13:04:22Z"
-    },
-    {
       "title": "SoftBank Group Stocks Jump 7.52% as Tokyo's AI Trade Snaps Back",
       "publisher": "GuruFocus.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-group-stocks-jump-7-184549925.html",
       "published_at": "2026-12-08T18:45:49Z"
-    },
-    {
-      "title": "Applied Materials Stocks Fall 2.97% as Export Bills Target China Equipment Sales",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-stocks-fall-2-182919299.html",
-      "published_at": "2026-12-08T18:29:19Z"
-    },
-    {
-      "title": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says",
-      "publisher": "Barrons.com",
-      "url": "https://www.barrons.com/articles/chip-equipment-makers-stock-839c6bd9?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-07T21:27:00Z"
     }
   ],
   "6861.T": [
@@ -417,6 +417,12 @@
   ],
   "6367.T": [
     {
+      "title": "DKILY or GRMN: Which Is the Better Value Stock Right Now?",
+      "publisher": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dkily-grmn-better-value-stock-154003209.html",
+      "published_at": "2026-12-09T15:40:03Z"
+    },
+    {
       "title": "40+ organizations partner with IWBI to improve indoor air testing",
       "publisher": "Facilities Dive",
       "url": "https://www.facilitiesdive.com/news/40-organizations-partner-with-iwbi-to-improve-iaq-testing/876703/",
@@ -439,12 +445,6 @@
       "publisher": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/daikin-industries-dkily-upgraded-buy-160002410.html",
       "published_at": "2026-11-06T16:00:02Z"
-    },
-    {
-      "title": "DKILY vs. GRMN: Which Stock Is the Better Value Option?",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dkily-vs-grmn-stock-better-154003093.html",
-      "published_at": "2026-11-06T15:40:03Z"
     }
   ],
   "8058.T": [
