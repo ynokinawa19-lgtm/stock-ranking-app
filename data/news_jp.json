@@ -263,12 +263,6 @@
       "published_at": "2026-12-11T03:46:38Z"
     },
     {
-      "title": "Nikkei Falls 3.3%, Dragged by Chip-Related Stocks",
-      "publisher": "The Wall Street Journal",
-      "url": "https://www.wsj.com/finance/stocks/nikkei-falls-3-3-dragged-by-chip-related-stocks-c1877d56?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-11T00:19:00Z"
-    },
-    {
       "title": "Tokyo Electron Stocks Slide 8.03% as Nvidia Filing Doubts Hit Asian Chip Equipment Names",
       "publisher": "GuruFocus.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/tokyo-electron-stocks-slide-8-192228302.html",
@@ -285,6 +279,12 @@
       "publisher": "GuruFocus.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/advantest-stocks-fall-4-55-174042077.html",
       "published_at": "2026-12-09T17:40:42Z"
+    },
+    {
+      "title": "‘Draconian’ U.S. Rules Aimed at Choking Chinese AI Hit Chip Equipment Stocks",
+      "publisher": "The Wall Street Journal",
+      "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/-draconian-u-s-rules-aimed-at-choking-chinese-ai-hit-chip-equipment-stocks-Xfeh54BWLuc1pgecU796?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-09T14:41:16Z"
     }
   ],
   "6861.T": [

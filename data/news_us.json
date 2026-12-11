@@ -1,6 +1,24 @@
 {
   "AAPL": [
     {
+      "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+      "published_at": "2026-12-10T17:52:29Z"
+    },
+    {
+      "title": "These 9 crowded ’quality havens’ are exposed to a bond rotation: BofA’s Hartnett",
+      "publisher": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/9-crowded-quality-havens-exposed-093209041.html",
+      "published_at": "2026-12-11T09:32:09Z"
+    },
+    {
+      "title": "Does Board Refresh Change The Bull Case For Insulet (PODD)?",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/does-board-refresh-change-bull-071704768.html",
+      "published_at": "2026-12-11T07:17:04Z"
+    },
+    {
       "title": "5 Biggest Companies in the World by Market Cap Heading into 2027",
       "publisher": "Insider Monkey",
       "url": "https://finance.yahoo.com/markets/stocks/articles/5-biggest-companies-world-market-024557662.html",
@@ -11,120 +29,102 @@
       "publisher": "The Wall Street Journal",
       "url": "https://www.wsj.com/arts-culture/television/timberlake-revisits-pop-star-drama-as-music-documentaries-boom-55932c26?siteid=yhoof2&yptr=yahoo",
       "published_at": "2026-12-11T02:00:00Z"
-    },
+    }
+  ],
+  "MSFT": [
     {
-      "title": "How Investors May Respond To Silicon Labs (SLAB) Virtual Device Testing",
-      "publisher": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-silicon-labs-012350733.html",
-      "published_at": "2026-12-11T01:23:50Z"
-    },
-    {
-      "title": "Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into 2027.",
-      "publisher": "Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/10/warren-buffett-s-favorite-tech-stock-was-apple-here-s-what-berkshire-s-usd76-billion-stake-says-heading-into-2027/",
-      "published_at": "2026-12-11T00:20:02Z"
+      "title": "MSFT Stock Alert: Microsoft Scrambles to Fix Actively Exploited Server Vulnerability",
+      "publisher": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/msft-stock-alert-microsoft-scrambles-105411692.html",
+      "published_at": "2026-12-11T10:54:11Z"
     },
     {
       "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
       "publisher": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
       "published_at": "2026-12-10T17:52:29Z"
-    }
-  ],
-  "MSFT": [
-    {
-      "title": "Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen Before,” Says Schwab’s Gordon. Can Nvidia Deliver?",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/techs-forward-earnings-estimates-topped-90-growth-which-we-have-just-never-seen-before-says-schwabs-gordon-can-nvidia-deliver?ref=yahoofinance&tlnk=yf-261210-52mxv39h",
-      "published_at": "2026-12-11T03:40:11Z"
     },
     {
-      "title": "5 Biggest Companies in the World by Market Cap Heading into 2027",
-      "publisher": "Insider Monkey",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/5-biggest-companies-world-market-024557662.html",
-      "published_at": "2026-12-11T02:45:57Z"
+      "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘Too Much Money on the Line’",
+      "publisher": "Benzinga Private Markets",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64066007/nvidia-microsoft-reportedly-rally-big-tech-to-fight-washingtons-potential-open-weight-ai-crackdown-too-much-money-on-the-line?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+      "published_at": "2026-12-11T09:59:38Z"
     },
     {
       "title": "Tech leads fresh rout across Asian markets as AI fears grow",
       "publisher": "AFP",
       "url": "https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html",
-      "published_at": "2026-12-11T02:40:52Z"
+      "published_at": "2026-12-11T08:52:58Z"
     },
     {
-      "title": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
-      "publisher": "Motley Fool",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/10/constellation-energy-vs-ge-vernova-which-energy-stock-comes-out-ahead/",
-      "published_at": "2026-12-11T00:54:32Z"
-    },
-    {
-      "title": "Recession Chances for 2027 Are “Now 30%,” Double Normal, per Diane Swonk. An AI Unwind Would Hit Nvidia First",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/recession-chances-for-2027-are-now-30-double-normal-per-diane-swonk-an-ai-unwind-would-hit-nvidia-first?ref=yahoofinance&tlnk=yf-261210-cm9w3q84",
-      "published_at": "2026-12-10T22:46:00Z"
+      "title": "Is Google Workspace Backup Altering The Investment Case For N-able (NABL)?",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/google-workspace-backup-altering-investment-062343291.html",
+      "published_at": "2026-12-11T06:23:43Z"
     }
   ],
   "NVDA": [
     {
-      "title": "Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/palantirs-alex-karp-praises-nvidia-ceo-jensen-huang-as-a-titan-of-ai-industry-220944735.html",
-      "published_at": "2026-12-10T22:09:44Z"
-    },
-    {
-      "title": "Could Washington's AI pushback end up hindering open-weight models?",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/could-washingtons-ai-pushback-end-up-hindering-open-weight-models-220504392.html",
-      "published_at": "2026-12-10T22:05:04Z"
-    },
-    {
-      "title": "Nvidia's 'fourfold' developments are driving the tech sell-off: Strategist",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/nvidias-fourfold-developments-are-driving-the-tech-sell-off-strategist-220129751.html",
-      "published_at": "2026-12-10T22:01:29Z"
-    },
-    {
-      "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries",
       "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
-      "published_at": "2026-12-10T17:52:29Z"
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
+      "published_at": "2026-12-11T09:18:20Z"
+    },
+    {
+      "title": "Fed rate hike lands at the worst possible moment for the anxious AI trade",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html",
+      "published_at": "2026-12-11T11:00:00Z"
+    },
+    {
+      "title": "AI stocks are getting hammered. Data center delays and power grid fears are why",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html",
+      "published_at": "2026-12-11T10:21:34Z"
     },
     {
       "title": "Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee",
       "publisher": "Yahoo Finance",
       "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html",
       "published_at": "2026-12-10T18:55:06Z"
+    },
+    {
+      "title": "Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/palantirs-alex-karp-praises-nvidia-ceo-jensen-huang-as-a-titan-of-ai-industry-220944735.html",
+      "published_at": "2026-12-10T22:09:44Z"
     }
   ],
   "GOOGL": [
     {
-      "title": "5 Biggest Companies in the World by Market Cap Heading into 2027",
-      "publisher": "Insider Monkey",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/5-biggest-companies-world-market-024557662.html",
-      "published_at": "2026-12-11T02:45:57Z"
+      "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+      "published_at": "2026-12-10T17:52:29Z"
     },
     {
-      "title": "Fund manager picks 5 stocks for 2027: Nvidia isn't one of them",
-      "publisher": "TheStreet",
-      "url": "https://www.thestreet.com/investing/fund-manager-picks-5-stocks-for-2027-and-nvidia-isnt-one-of-them",
-      "published_at": "2026-12-11T01:24:29Z"
+      "title": "2 Unstoppable AI Stocks to Buy After the Nasdaq Correction",
+      "publisher": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/11/2-unstoppable-ai-stocks-buy-after-nasdaq-correction/",
+      "published_at": "2026-12-11T09:15:02Z"
     },
     {
-      "title": "How Investors May Respond To Silicon Labs (SLAB) Virtual Device Testing",
-      "publisher": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-silicon-labs-012350733.html",
-      "published_at": "2026-12-11T01:23:50Z"
-    },
-    {
-      "title": "Could Broadcom Actually Climb 114%? Or Is Baird Totally Wrong?",
+      "title": "Amazon’s Anthropic Stake Sat at $238.7 Billion on Sept. 30. 303 Million Shares Hitting the Market Will Test It",
       "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/could-broadcom-actually-climb-114-or-is-baird-totally-wrong?ref=yahoofinance&tlnk=yf-261210-pvqwm76w",
-      "published_at": "2026-12-10T22:53:24Z"
+      "url": "https://www.tikr.com/blog/amazons-anthropic-stake-sat-at-238-7-billion-on-sept-30-303-million-shares-hitting-the-market-will-test-it?ref=yahoofinance&tlnk=yf-261211-3mqqcqcg",
+      "published_at": "2026-12-11T08:29:49Z"
     },
     {
-      "title": "Alphabet Inc. (GOOG) Dips More Than Broader Market: What You Should Know",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-dips-more-214505524.html",
-      "published_at": "2026-12-10T21:45:05Z"
+      "title": "Shots Fired: Tesla’s Miami Cybercab Rides Are “Currently $5.” That’s a Problem for Uber",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/shots-fired-teslas-miami-cybercab-rides-are-currently-5-thats-a-problem-for-uber?ref=yahoofinance&tlnk=yf-261211-r84244hj",
+      "published_at": "2026-12-11T08:26:34Z"
+    },
+    {
+      "title": "Is Google Workspace Backup Altering The Investment Case For N-able (NABL)?",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/google-workspace-backup-altering-investment-062343291.html",
+      "published_at": "2026-12-11T06:23:43Z"
     }
   ],
   "AMZN": [
@@ -135,92 +135,92 @@
       "published_at": "2026-12-10T19:54:04Z"
     },
     {
-      "title": "Amazon is losing the fight against Mamdani-backed delivery worker bill",
+      "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
       "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/amazon-is-losing-the-fight-against-mamdani-backed-delivery-worker-bill-183825979.html",
-      "published_at": "2026-12-10T18:38:25Z"
+      "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+      "published_at": "2026-12-10T17:52:29Z"
     },
     {
-      "title": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
-      "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/article/amazons-rocket-deals-show-why-catching-up-to-spacexs-starlink-will-be-so-hard-180122383.html",
-      "published_at": "2026-12-10T18:01:22Z"
+      "title": "Amazon Wants to Challenge Nvidia With Its AI Chip. Is This a Winning Strategy?",
+      "publisher": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/11/amazon-wants-to-challenge-nvidia-with-its-ai-chip-is-this-a-winning-strategy/",
+      "published_at": "2026-12-11T10:06:01Z"
     },
     {
-      "title": "Amazon plans to launch portable AI gadgets in 2027",
-      "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/article/amazon-plans-to-launch-portable-ai-gadgets-in-2027-150941565.html",
-      "published_at": "2026-12-10T15:09:41Z"
+      "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘Too Much Money on the Line’",
+      "publisher": "Benzinga Private Markets",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64066007/nvidia-microsoft-reportedly-rally-big-tech-to-fight-washingtons-potential-open-weight-ai-crackdown-too-much-money-on-the-line?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+      "published_at": "2026-12-11T09:59:38Z"
     },
     {
-      "title": "NYC Mayor Mamdani takes aim at Amazon's delivery operations",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/nyc-mayor-mamdani-takes-aim-at-amazons-delivery-operations-144209105.html",
-      "published_at": "2026-12-10T14:42:09Z"
+      "title": "Amazon’s Anthropic Stake Sat at $238.7 Billion on Sept. 30. 303 Million Shares Hitting the Market Will Test It",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/amazons-anthropic-stake-sat-at-238-7-billion-on-sept-30-303-million-shares-hitting-the-market-will-test-it?ref=yahoofinance&tlnk=yf-261211-3mqqcqcg",
+      "published_at": "2026-12-11T08:29:49Z"
     }
   ],
   "META": [
     {
-      "title": "Amazon plans to launch portable AI gadgets in 2027",
-      "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/article/amazon-plans-to-launch-portable-ai-gadgets-in-2027-150941565.html",
-      "published_at": "2026-12-10T15:09:41Z"
+      "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘Too Much Money on the Line’",
+      "publisher": "Benzinga Private Markets",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64066007/nvidia-microsoft-reportedly-rally-big-tech-to-fight-washingtons-potential-open-weight-ai-crackdown-too-much-money-on-the-line?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+      "published_at": "2026-12-11T09:59:38Z"
     },
     {
-      "title": "Meta Platforms (META) is Amongst the Most Promising Names Within the Trillion Dollar Club",
-      "publisher": "Insider Monkey",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-amongst-most-025202760.html",
-      "published_at": "2026-12-11T02:52:02Z"
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "publisher": "TechCrunch",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-agent-instinct-rolls-own-074120503.html",
+      "published_at": "2026-12-11T07:41:20Z"
     },
     {
-      "title": "Activists invoke new U.S. law to challenge Meta’s Louisiana data centre",
+      "title": "Anthropic CEO flags mounting AI risks, bashes tech CEOs for misunderstanding AI",
       "publisher": "Investing.com",
-      "url": "https://finance.yahoo.com/economy/policy/articles/activists-invoke-u-law-challenge-021909356.html",
-      "published_at": "2026-12-11T02:19:09Z"
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-flags-mounting-ai-065626320.html",
+      "published_at": "2026-12-11T06:56:26Z"
     },
     {
-      "title": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
-      "publisher": "Motley Fool",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/10/constellation-energy-vs-ge-vernova-which-energy-stock-comes-out-ahead/",
-      "published_at": "2026-12-11T00:54:32Z"
+      "title": "Hyperscaler Capex Was Set to Grow Nearly 40% in 2027. Joe Terranova Says “Cut It in Half.” Nvidia Feels It",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/hyperscaler-capex-was-set-to-grow-nearly-40-in-2027-joe-terranova-says-cut-it-in-half-nvidia-feels-it?ref=yahoofinance&tlnk=yf-261211-5wf24987",
+      "published_at": "2026-12-11T06:11:42Z"
     },
     {
-      "title": "Nvidia as a Board Issue: Vinson & Elkins Partner Zach Swartz, Live at Nasdaq",
-      "publisher": "CorpGov.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-issue-vinson-elkins-215644294.html",
-      "published_at": "2026-12-10T21:56:44Z"
+      "title": "Debt-Funded AI Build-Out Is “Much More Sensitive to Interest Rate Hikes,” per Diane Swonk. Oracle and CoreWeave Feel It First",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/debt-funded-ai-build-out-is-much-more-sensitive-to-interest-rate-hikes-per-diane-swonk-oracle-and-coreweave-feel-it-first?ref=yahoofinance&tlnk=yf-261211-mq6qx35v",
+      "published_at": "2026-12-11T05:43:38Z"
     }
   ],
   "TSLA": [
     {
-      "title": "Analyst: Tesla now a bet on 'humanoid robots and autonomy'",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/analyst-tesla-now-a-bet-on-humanoid-robots-and-autonomy-152120274.html",
-      "published_at": "2026-12-10T15:21:20Z"
+      "title": "Tesla’s Driver-Assistance Technology Receives 52% Support in European Survey Ahead of Potential EU Approval Vote",
+      "publisher": "InvestorsHub",
+      "url": "https://investorshub.advfn.com/market-news/article/41664/teslas-driver-assistance-technology-receives-52-support-in-european-survey-ahead-of-potential-eu-approval-vote",
+      "published_at": "2026-12-11T11:00:50Z"
     },
     {
-      "title": "Decoding the Fed rate decision, and Sozzi's bottom lines for Nvidia and Broadcom",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/decoding-the-fed-rate-decision-and-sozzis-bottom-lines-for-nvidia-and-broadcom-151028190.html",
-      "published_at": "2026-12-10T15:10:28Z"
+      "title": "This Week In Electric Vehicles - Hubber Powers Up Urban Infrastructure With $20M Investment",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/energy/articles/week-electric-vehicles-hubber-powers-103926395.html",
+      "published_at": "2026-12-11T10:39:26Z"
     },
     {
-      "title": "SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally",
-      "publisher": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/spcx-tesla-merger-fallout-outrun-rklb-vsat-asts-slide-earnings-shine-off-pl-rally/cN5Fx1nR9UF",
-      "published_at": "2026-12-11T04:17:55Z"
-    },
-    {
-      "title": "As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy",
+      "title": "Elon Musk Is Saving Tesla's Best Chip for Optimus. Here's the Supplier That Wins.",
       "publisher": "Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/10/as-tesla-spacex-merger-talks-end-only-one-of-the-stocks-is-a-buy/",
-      "published_at": "2026-12-11T03:21:02Z"
+      "url": "https://www.fool.com/investing/2026/12/11/elon-musk-is-saving-teslas-best-chip-for-optimus-heres-the-supplier-that-wins/",
+      "published_at": "2026-12-11T10:26:01Z"
     },
     {
-      "title": "Tesla Stock Dropped After the SpaceX Merger Was Called Off. It's Still Overvalued.",
-      "publisher": "Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/10/tesla-stock-dropped-after-the-spacex-merger-was-called-off-it-s-still-overvalued/",
-      "published_at": "2026-12-11T03:20:02Z"
+      "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+      "published_at": "2026-12-10T17:52:29Z"
+    },
+    {
+      "title": "Buying a Car That Can’t Drive Itself Will Feel Like Buying One “Without a Steering Wheel,” Says Rivian’s CEO",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/buying-a-car-that-cant-drive-itself-will-feel-like-buying-one-without-a-steering-wheel-says-rivians-ceo?ref=yahoofinance&tlnk=yf-261211-frc8x22x",
+      "published_at": "2026-12-11T10:05:23Z"
     }
   ],
   "AVGO": [
@@ -231,31 +231,43 @@
       "published_at": "2026-12-10T13:31:38Z"
     },
     {
-      "title": "Broadcom stock pares gains as BofA cuts price target on 2028 AI spending concerns",
+      "title": "Fed rate hike lands at the worst possible moment for the anxious AI trade",
       "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/article/broadcom-stock-pares-gains-as-bofa-cuts-price-target-on-2028-ai-spending-concerns-154018948.html",
-      "published_at": "2026-12-10T15:40:18Z"
+      "url": "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html",
+      "published_at": "2026-12-11T11:00:00Z"
     },
     {
-      "title": "Decoding the Fed rate decision, and Sozzi's bottom lines for Nvidia and Broadcom",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/decoding-the-fed-rate-decision-and-sozzis-bottom-lines-for-nvidia-and-broadcom-151028190.html",
-      "published_at": "2026-12-10T15:10:28Z"
+      "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+      "published_at": "2026-12-10T17:52:29Z"
     },
     {
-      "title": "Q4 earnings roundup: Broadcom and Adobe both beat estimates",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/q4-earnings-roundup-broadcom-and-adobe-both-beat-estimates-150502605.html",
-      "published_at": "2026-12-10T15:05:02Z"
+      "title": "Nvidia’s 10-Q Filing With No Retrospective Change, Strong Broadcom Report Soothed AI Investors This Week",
+      "publisher": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-10-q-filing-with-no-retrospective-change-strong-broadcom-report-soothed-ai-investors-this-week/cN5858CR9yb",
+      "published_at": "2026-12-11T09:24:30Z"
     },
     {
-      "title": "15 things to like about Broadcom's Q4",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/15-things-to-like-about-broadcoms-q4-145616032.html",
-      "published_at": "2026-12-10T14:56:16Z"
+      "title": "Zacks Investment Ideas feature highlights: Broadcom",
+      "publisher": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-063000960.html",
+      "published_at": "2026-12-11T06:30:00Z"
     }
   ],
   "AMD": [
+    {
+      "title": "AI stocks are getting hammered. Data center delays and power grid fears are why",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html",
+      "published_at": "2026-12-11T10:21:34Z"
+    },
+    {
+      "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘Too Much Money on the Line’",
+      "publisher": "Benzinga Private Markets",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64066007/nvidia-microsoft-reportedly-rally-big-tech-to-fight-washingtons-potential-open-weight-ai-crackdown-too-much-money-on-the-line?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+      "published_at": "2026-12-11T09:59:38Z"
+    },
     {
       "title": "Schneider Electric (ENXTPA:SU) Deepens AI Infrastructure Push With Two Global Partnerships",
       "publisher": "Simply Wall St.",
@@ -273,18 +285,6 @@
       "publisher": "TIKR",
       "url": "https://www.tikr.com/blog/citis-90-target-says-intels-63-plunge-went-too-far-it-all-comes-down-to-2028?ref=yahoofinance&tlnk=yf-261210-6hcv3x42",
       "published_at": "2026-12-10T22:54:11Z"
-    },
-    {
-      "title": "Stock Market Today, Dec. 10: Nvidia Slides on Possible Fines and Export-Control Risks in Late 10-Q",
-      "publisher": "Motley Fool",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-nvidia-slides-on-possible-fines-and-export-control-risks-in-late-10-q/",
-      "published_at": "2026-12-10T22:15:14Z"
-    },
-    {
-      "title": "Advanced Micro Devices (AMD) Suffers a Larger Drop Than the General Market: Key Insights",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-suffers-214503062.html",
-      "published_at": "2026-12-10T21:45:03Z"
     }
   ],
   "NFLX": [
@@ -321,6 +321,12 @@
   ],
   "CRM": [
     {
+      "title": "What Salesforce (CRM) AI Partnerships Mean For Shareholders",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-ai-partnerships-mean-062030615.html",
+      "published_at": "2026-12-11T06:20:30Z"
+    },
+    {
       "title": "Salesforce vs ServiceNow valuation: which stock offers better value now",
       "publisher": "Investing.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-vs-servicenow-valuation-stock-205527195.html",
@@ -343,15 +349,27 @@
       "publisher": "24/7 Wall St.",
       "url": "https://247wallst.com/investing/2026/12/10/salesforce-co-founder-parker-harris-just-cashed-out-25-million-of-stock/",
       "published_at": "2026-12-10T15:38:15Z"
-    },
-    {
-      "title": "Snowflake Is Up 30% in a Year. TD Cowen Sees Another 54%",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/snowflake-is-up-31-in-a-year-td-cowen-sees-another-54?ref=yahoofinance&tlnk=yf-261210-5599vjcc",
-      "published_at": "2026-12-10T14:23:49Z"
     }
   ],
   "ORCL": [
+    {
+      "title": "Stock Futures Fall As AI Spending Concerns Rattle Markets — PANW, ORCL, GME, RBLX In Focus",
+      "publisher": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-as-ai-spending-concerns-rattle-markets-panw-orcl-gme-rblx-in-focus/cN5845GR9yI",
+      "published_at": "2026-12-11T10:56:38Z"
+    },
+    {
+      "title": "3 Top Insider Stocks To Watch With Up To 87% Earnings Growth",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-top-insider-stocks-watch-101310784.html",
+      "published_at": "2026-12-11T10:13:10Z"
+    },
+    {
+      "title": "Debt-Funded AI Build-Out Is “Much More Sensitive to Interest Rate Hikes,” per Diane Swonk. Oracle and CoreWeave Feel It First",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/debt-funded-ai-build-out-is-much-more-sensitive-to-interest-rate-hikes-per-diane-swonk-oracle-and-coreweave-feel-it-first?ref=yahoofinance&tlnk=yf-261211-mq6qx35v",
+      "published_at": "2026-12-11T05:43:38Z"
+    },
     {
       "title": "ORCL Stock Near 3-Year Low: ‘Customer Concentration Risk Is Real,’ Say Analysts Ahead Of Earnings",
       "publisher": "Stocktwits",
@@ -363,38 +381,20 @@
       "publisher": "TIKR",
       "url": "https://www.tikr.com/blog/guggenheims-400-target-says-oracles-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261210-7r57m8w9",
       "published_at": "2026-12-11T01:44:03Z"
-    },
-    {
-      "title": "Bloom Energy Sinks 7% as Nvidia Warns AI Builders Face Trouble “Securing Land and Power”",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/bloom-energy-sinks-7-as-nvidia-warns-ai-builders-face-trouble-securing-land-and-power?ref=yahoofinance&tlnk=yf-261210-3wxrpw46",
-      "published_at": "2026-12-10T21:42:17Z"
-    },
-    {
-      "title": "Planet Labs PBC (PL) Surpasses Q3 Earnings and Revenue Estimates",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/planet-labs-pbc-pl-surpasses-211502561.html",
-      "published_at": "2026-12-10T21:15:02Z"
-    },
-    {
-      "title": "12-10-2026: Fed Hikes, AI Financing + Cyber Fears Drive 3% Weekly Slide",
-      "publisher": "NYSE",
-      "url": "https://finance.yahoo.com/video/12-10-2026-fed-hikes-203856561.html",
-      "published_at": "2026-12-10T20:38:56Z"
     }
   ],
   "ADBE": [
     {
-      "title": "Q4 earnings roundup: Broadcom and Adobe both beat estimates",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/q4-earnings-roundup-broadcom-and-adobe-both-beat-estimates-150502605.html",
-      "published_at": "2026-12-10T15:05:02Z"
+      "title": "Nvidia’s 10-Q Filing With No Retrospective Change, Strong Broadcom Report Soothed AI Investors This Week",
+      "publisher": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-10-q-filing-with-no-retrospective-change-strong-broadcom-report-soothed-ai-investors-this-week/cN5858CR9yb",
+      "published_at": "2026-12-11T09:24:30Z"
     },
     {
-      "title": "Adobe stock sinks as 2027 revenue forecast disappoints",
-      "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html",
-      "published_at": "2026-12-09T21:12:36Z"
+      "title": "Wall Street Wrap: Roblox And Ulta Win Analysts While Birkenstock, Adobe And Uber Face Doubts",
+      "publisher": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-roblox-and-ulta-win-analysts-while-birkenstock-adobe-and-uber-face-doubts/cN582AvR9yG",
+      "published_at": "2026-12-11T08:50:45Z"
     },
     {
       "title": "Adobe (ADBE) Stock Faces Q4 Results Reckoning On Slower ARR Growth",
@@ -423,36 +423,42 @@
       "published_at": "2026-12-10T22:10:55Z"
     },
     {
+      "title": "These 9 crowded ’quality havens’ are exposed to a bond rotation: BofA’s Hartnett",
+      "publisher": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/9-crowded-quality-havens-exposed-093209041.html",
+      "published_at": "2026-12-11T09:32:09Z"
+    },
+    {
+      "title": "Mama's Creations (MAMA) Stock Fair Value Falls After Weak Q3 Prompts Analyst Cuts",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mamas-creations-mama-stock-fair-081152221.html",
+      "published_at": "2026-12-11T08:11:52Z"
+    },
+    {
+      "title": "Costco (COST) Q1 2027 Earnings Call Transcript",
+      "publisher": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/12/11/costco-cost-q1-2027-earnings-call-transcript/",
+      "published_at": "2026-12-11T06:30:38Z"
+    },
+    {
       "title": "Costco Says Its $30 Special Dividend to Workers’ 401(k)s Cut Its Taxes by $153 Million. A 61-Year-Old With 220 Costco Shares in Her 401(k) Got $6,600",
       "publisher": "24/7 Wall St.",
       "url": "https://247wallst.com/investing/2026/12/10/costco-says-its-30-special-dividend-to-workers-401ks-cut-its-taxes-by-153-million-a-61-year-old-with-220-costco-shares-in-her-401k-got-6600/",
       "published_at": "2026-12-11T04:23:00Z"
-    },
-    {
-      "title": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
-      "publisher": "Investor's Business Daily",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-dives-fed-reaction-nvidia-lows/?src=A00220&yptr=yahoo",
-      "published_at": "2026-12-11T04:04:11Z"
-    },
-    {
-      "title": "COST Stock Edges Up Overnight: Costco Plans To Use $305M Q1 Tariff Refund To Lower Prices",
-      "publisher": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/cost-stock-costco-tariff-refund-price-cuts-q2-earnings-impact/cN5Fvs2R9Ul",
-      "published_at": "2026-12-11T03:13:05Z"
-    },
-    {
-      "title": "What Costco Wholesale (COST) Said on Its Q1 Earnings Call",
-      "publisher": "MarketBeat",
-      "url": "https://www.marketbeat.com/instant-alerts/transcript-what-costco-wholesale-cost-said-on-its-q1-earnings-call-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "published_at": "2026-12-11T01:12:46Z"
     }
   ],
   "JPM": [
     {
-      "title": "A few of the shocking numbers from JPMorgan's sports-betting report",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/a-few-of-the-shocking-numbers-from-jpmorgans-sports-betting-report-161944789.html",
-      "published_at": "2026-12-10T16:19:44Z"
+      "title": "Genius Sports (GENI) Stock Sees Modest Fair Value Cut As Analysts Weigh Growth Risks",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/genius-sports-geni-stock-sees-070721699.html",
+      "published_at": "2026-12-11T07:07:21Z"
+    },
+    {
+      "title": "JPMorgan Just Dropped 11% in a Month, but Its CFO Calls It “Good Volatile.” Time to Load Up?",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/jpmorgan-just-dropped-11-in-a-month-but-its-cfo-calls-it-good-volatile-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-qj2j6j6h",
+      "published_at": "2026-12-11T04:59:54Z"
     },
     {
       "title": "UPS Is Up 14% in a Year. J.P. Morgan Says That’s Enough",
@@ -471,12 +477,6 @@
       "publisher": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-jpm-falls-214503042.html",
       "published_at": "2026-12-10T21:45:03Z"
-    },
-    {
-      "title": "JPMorgan Investment Arm Wins Approval For Office Development",
-      "publisher": "Bisnow",
-      "url": "https://www.bisnow.com/news/london/office/jp-morgan-investment-arm-wins-approval-for-latest-office-development-play",
-      "published_at": "2026-12-10T21:26:59Z"
     }
   ]
 }
