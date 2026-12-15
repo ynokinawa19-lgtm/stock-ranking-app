@@ -1,6 +1,12 @@
 {
   "7203.T": [
     {
+      "title": "Isuzu to double its investment in Thailand by 2030",
+      "publisher": "Just Auto",
+      "url": "https://www.just-auto.com/news/isuzu-to-double-its-investment-in-thailand-by-2030/",
+      "published_at": "2026-12-15T11:07:49Z"
+    },
+    {
       "title": "Memory Chips Will Add “$300 to the Cost of a New Car,” Mobility Global Says. Carmakers Now Compete With AI",
       "publisher": "TIKR",
       "url": "https://www.tikr.com/blog/memory-chips-will-add-300-to-the-cost-of-a-new-car-mobility-global-says-carmakers-now-compete-with-ai?ref=yahoofinance&tlnk=yf-261214-c7wfhm6f",
@@ -23,12 +29,6 @@
       "publisher": "TIKR",
       "url": "https://www.tikr.com/blog/opinion-musk-does-not-earn-his-cost-of-capital-per-george-noble-teslas-returns-will-decide-whos-right?ref=yahoofinance&tlnk=yf-261213-79gx9cw8",
       "published_at": "2026-12-13T21:35:31Z"
-    },
-    {
-      "title": "Companies Delivered “10x or Even 50x Savings in the Cost per Token,” Says Microsoft’s AI CEO. Azure’s Margins Should Follow",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/companies-delivered-10x-or-even-50x-savings-in-the-cost-per-token-says-microsofts-ai-ceo-azures-margins-should-follow?ref=yahoofinance&tlnk=yf-261213-r8cr22pc",
-      "published_at": "2026-12-13T17:35:35Z"
     }
   ],
   "6758.T": [
@@ -65,6 +65,24 @@
   ],
   "9984.T": [
     {
+      "title": "SoftBank (TSE:9434) Stock Looks Fully Priced As Its 114% Run Continues",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-tse-9434-stock-looks-141337510.html",
+      "published_at": "2026-12-15T14:13:37Z"
+    },
+    {
+      "title": "SoftBank (TSE:9434) Launches AI INNOVENDOR Brand For Telecom Carriers",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/softbank-tse-9434-launches-ai-131117533.html",
+      "published_at": "2026-12-15T13:11:17Z"
+    },
+    {
+      "title": "ClickHouse raises $500m Series E at $25bn valuation",
+      "publisher": "Verdict",
+      "url": "https://www.verdict.co.uk/clickhouse-raises-500m-series-e/",
+      "published_at": "2026-12-15T10:19:26Z"
+    },
+    {
       "title": "Stocks to Watch Recap: AstraZeneca, Anthropic, Meta Platforms",
       "publisher": "The Wall Street Journal",
       "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026/card/stocks-to-watch-astrazeneca-anthropic-trump-media-1SKwTnD3TpFxFVZfGSpW?siteid=yhoof2&yptr=yahoo",
@@ -75,27 +93,21 @@
       "publisher": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-tse-9984-stock-may-191029087.html",
       "published_at": "2026-12-14T19:10:29Z"
-    },
-    {
-      "title": "SoftBank Just Set Up a $311 Million Deal Against Its Symbotic Stake",
-      "publisher": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/14/softbank-just-set-up-a-311-million-deal-against-its-symbotic-stake/",
-      "published_at": "2026-12-14T14:37:18Z"
-    },
-    {
-      "title": "OpenAI’s New Model Gets Positive Feedback After Financial Setbacks",
-      "publisher": "The Wall Street Journal",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026/card/openai-s-new-model-gets-positive-feedback-after-financial-setbacks-INIrEjgh2zsTenhd2yVf?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-14T11:45:16Z"
-    },
-    {
-      "title": "Asian Equities Rise as Tech Stocks Rebound",
-      "publisher": "The Wall Street Journal",
-      "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-as-tech-stocks-rebound-0c7d73bd?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-14T06:56:00Z"
     }
   ],
   "8306.T": [
+    {
+      "title": "Euro Could Fall Below $1.07 if Dollar Rises Further",
+      "publisher": "The Wall Street Journal",
+      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-15T14:22:00Z"
+    },
+    {
+      "title": "CoreWeave Just Borrowed $4.3 Billion at Half Its Junk-Bond Rate",
+      "publisher": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/15/coreweave-just-borrowed-4-3-billion-at-half-its-junk-bond-rate/",
+      "published_at": "2026-12-15T13:52:56Z"
+    },
     {
       "title": "Anthropic is joining the Nasdaq-100, and CoreWeave is getting kicked out",
       "publisher": "Yahoo Finance Video",
@@ -113,18 +125,6 @@
       "publisher": "IntelliNews",
       "url": "https://www.intellinews.com/boj-poised-to-raise-rates-as-japans-economy-shrinks/",
       "published_at": "2026-12-09T05:21:18Z"
-    },
-    {
-      "title": "CoreWeave's $4.3 billion financing deal reveals a surprising shift in investor demand",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/technology/ai/articles/coreweaves-4-3-billion-financing-160058971.html",
-      "published_at": "2026-12-04T16:00:58Z"
-    },
-    {
-      "title": "CoreWeave’s $4.3B Loan Offering Is Getting Enough Takers, Helping Reduce Its Financing Cost",
-      "publisher": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/core-weave-s-4-3-b-loan-offering-is-getting-enough-takers-helping-reduce-its-financing-cost/cN5dcVGR9A8",
-      "published_at": "2026-12-03T21:58:28Z"
     }
   ],
   "6501.T": [
@@ -193,6 +193,12 @@
   ],
   "6098.T": [
     {
+      "title": "Here's Why Recruit Holdings Co. (RCRUY) Is a Great 'Buy the Bottom' Stock Now",
+      "publisher": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-recruit-holdings-co-135502610.html",
+      "published_at": "2026-12-15T13:55:02Z"
+    },
+    {
       "title": "3 Reasons Why Growth Investors Shouldn't Overlook Recruit Holdings Co. (RCRUY)",
       "publisher": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/3-reasons-why-growth-investors-164501984.html",
@@ -215,12 +221,6 @@
       "publisher": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/recruit-holdings-tse-6098-stock-201413843.html",
       "published_at": "2026-10-19T20:14:13Z"
-    },
-    {
-      "title": "Recruit Holdings Co., Ltd. (RCRUY) Is Up 5.23% in One Week: What You Should Know",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/recruit-holdings-co-ltd-rcruy-150005037.html",
-      "published_at": "2026-10-16T15:00:05Z"
     }
   ],
   "4063.T": [
@@ -257,6 +257,12 @@
   ],
   "8035.T": [
     {
+      "title": "Wall Street split on ASM: UBS downgrades to Neutral, BofA names it a top pick",
+      "publisher": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-split-asm-ubs-110505442.html",
+      "published_at": "2026-12-15T11:05:05Z"
+    },
+    {
       "title": "MATCH Act's inclusion in defense bill disquiets foreign governments worried about US oversteps",
       "publisher": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/article/match-acts-inclusion-in-defense-bill-disquiets-foreign-governments-worried-about-us-oversteps-200543729.html",
@@ -279,21 +285,9 @@
       "publisher": "GuruFocus.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/kioxia-stocks-fall-5-68-183528622.html",
       "published_at": "2026-12-09T18:35:28Z"
-    },
-    {
-      "title": "Advantest Stocks Fall 4.55% as Tokyo Chip Selloff Overshadows SEMICON Japan Launches",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/advantest-stocks-fall-4-55-174042077.html",
-      "published_at": "2026-12-09T17:40:42Z"
     }
   ],
   "6861.T": [
-    {
-      "title": "Nikkei Falls 0.6%, Tracking Wall Street’s Losses",
-      "publisher": "The Wall Street Journal",
-      "url": "https://www.wsj.com/finance/stocks/nikkei-falls-0-6-tracking-wall-streets-losses-6ce7afad?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-15T00:36:00Z"
-    },
     {
       "title": "Keyence (TSE:6861) Stock Could Sit Above Fair Value On Earnings",
       "publisher": "Simply Wall St.",
@@ -317,6 +311,12 @@
       "publisher": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/keyence-tse-6861-stock-looks-211659991.html",
       "published_at": "2026-10-09T21:16:59Z"
+    },
+    {
+      "title": "Are Industrial Products Stocks Lagging  Keyence (KYCCF) This Year?",
+      "publisher": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/industrial-products-stocks-lagging-keyence-124004935.html",
+      "published_at": "2026-10-09T12:40:04Z"
     }
   ],
   "7974.T": [
@@ -385,6 +385,18 @@
   ],
   "4519.T": [
     {
+      "title": "Chugai and Frontier agree $1.046bn cancer drug discovery licensing deal",
+      "publisher": "Hospital Management",
+      "url": "https://www.hospitalmanagement.net/news/chugai-frontier-1bn-cancer-drug-deal/",
+      "published_at": "2026-12-15T10:46:35Z"
+    },
+    {
+      "title": "Chugai and Frontier agree $1.046bn cancer drug discovery licensing deal",
+      "publisher": "Pharmaceutical Technology",
+      "url": "https://www.pharmaceutical-technology.com/news/chugai-frontier-1bn-cancer-drug-deal/",
+      "published_at": "2026-12-15T10:46:35Z"
+    },
+    {
       "title": "3 Japanese Defensive Stocks To Own In December 2026",
       "publisher": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/3-japanese-defensive-stocks-own-110944044.html",
@@ -401,18 +413,6 @@
       "publisher": "The Wall Street Journal",
       "url": "https://www.wsj.com/finance/stocks/healthcare-stocks-fall-as-market-rout-spreads-f789b5c8?siteid=yhoof2&yptr=yahoo",
       "published_at": "2026-11-06T11:54:00Z"
-    },
-    {
-      "title": "Chugai Pharmaceutical (TSE:4519) Stock Price Trails Strong Q3 Earnings",
-      "publisher": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/chugai-pharmaceutical-tse-4519-stock-062837688.html",
-      "published_at": "2026-10-29T06:28:37Z"
-    },
-    {
-      "title": "Chugai expects full-year results to beat forecast as drug exports and royalties gr",
-      "publisher": "Investing.com",
-      "url": "https://finance.yahoo.com/healthcare/articles/chugai-expects-full-results-beat-085643791.html",
-      "published_at": "2026-10-27T08:56:43Z"
     }
   ],
   "6367.T": [
@@ -449,6 +449,12 @@
   ],
   "8058.T": [
     {
+      "title": "Isuzu to double its investment in Thailand by 2030",
+      "publisher": "Just Auto",
+      "url": "https://www.just-auto.com/news/isuzu-to-double-its-investment-in-thailand-by-2030/",
+      "published_at": "2026-12-15T11:07:49Z"
+    },
+    {
       "title": "Mitsubishi invests in Masan Group’s food-and-drinks business",
       "publisher": "Just Food",
       "url": "https://www.just-food.com/news/mitsubishi-invests-in-masan-groups-food-and-drinks-business/",
@@ -471,12 +477,6 @@
       "publisher": "Mining Technology",
       "url": "https://www.mining-technology.com/news/hudbay-construction-copper-world-project-arizona/",
       "published_at": "2026-12-09T08:34:02Z"
-    },
-    {
-      "title": "Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally",
-      "publisher": "Reuters",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/buffetts-big-bet-japan-trading-014457358.html",
-      "published_at": "2026-12-02T09:39:12Z"
     }
   ]
 }
