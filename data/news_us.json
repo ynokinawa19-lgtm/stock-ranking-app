@@ -1,6 +1,12 @@
 {
   "AAPL": [
     {
+      "title": "OpenAI impresses with release of \"SkyDive\", AI build-out spending not over for Oracle",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/openai-impresses-with-release-of-skydive-ai-build-out-spending-not-over-for-oracle-221215985.html",
+      "published_at": "2026-12-15T22:12:15Z"
+    },
+    {
       "title": "Why the creators of Apple iOS Shortcuts left to create OpenAI's Skydive",
       "publisher": "Yahoo Finance Video",
       "url": "https://finance.yahoo.com/video/why-the-creators-of-apple-ios-shortcuts-left-to-create-openais-skydive-213336900.html",
@@ -13,22 +19,16 @@
       "published_at": "2026-12-15T21:23:01Z"
     },
     {
-      "title": "Nvidia stock hits lowest level since May 2025",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/nvidia-stock-hits-lowest-level-since-may-2025-215840343.html",
-      "published_at": "2026-12-15T21:58:40Z"
+      "title": "The AI Boom Has an Unexpected Casualty: Affordable Smartphones",
+      "publisher": "Benzinga",
+      "url": "https://finance.yahoo.com/technology/articles/ai-boom-unexpected-casualty-affordable-013004652.html",
+      "published_at": "2026-12-16T01:30:04Z"
     },
     {
-      "title": "Here's Why Apple (AAPL) Fell More Than Broader Market",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-apple-aapl-fell-214504432.html",
-      "published_at": "2026-12-15T21:45:04Z"
-    },
-    {
-      "title": "How major US stock indexes fared Tuesday 12/15/2026",
-      "publisher": "Associated Press",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
-      "published_at": "2026-12-15T21:16:21Z"
+      "title": "Apple CEO John Ternus meets Kevin Sinfield, the man pushing his products to their extremes",
+      "publisher": "The Independent",
+      "url": "https://www.independent.co.uk/tech/apple-john-ternus-ceo-kevin-sinfield-watch-b3103413.html",
+      "published_at": "2026-12-16T00:57:41Z"
     }
   ],
   "MSFT": [
@@ -39,28 +39,28 @@
       "published_at": "2026-12-14T19:31:24Z"
     },
     {
-      "title": "This startup's AI agent prompts the user instead of waiting",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/this-startups-ai-agent-prompts-the-user-instead-of-waiting-221932134.html",
-      "published_at": "2026-12-15T22:19:32Z"
+      "title": "Anthony Pompliano Says Government’s Free Money Is Making College, Food, Housing Expensive",
+      "publisher": "Benzinga",
+      "url": "https://finance.yahoo.com/economy/policy/articles/anthony-pompliano-says-government-free-003005119.html",
+      "published_at": "2026-12-16T00:30:05Z"
     },
     {
-      "title": "Stock Market Today, Dec. 15: Oracle Jumps on Strong Fiscal Q2 Results and Raised Guidance",
-      "publisher": "Motley Fool",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-oracle-jumps-on-strong-fiscal-q2-results-and-raised-guidance/",
-      "published_at": "2026-12-15T22:16:41Z"
+      "title": "3 AI Stocks With Revenue Growth Up To 35%",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-001547647.html",
+      "published_at": "2026-12-16T00:15:47Z"
     },
     {
-      "title": "Nvidia stock hits lowest level since May 2025",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/nvidia-stock-hits-lowest-level-since-may-2025-215840343.html",
-      "published_at": "2026-12-15T21:58:40Z"
+      "title": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/ais-productivity-gain-is-basically-none-after-a-1000x-spending-jump-per-gary-marcus-microsoft-has-to-prove-him-wrong?ref=yahoofinance&tlnk=yf-261215-qc495p23",
+      "published_at": "2026-12-15T22:39:16Z"
     },
     {
-      "title": "Microsoft Issued An Emergency Fix After NASA Cyberattack. Its Shares Still Extend Losses.",
-      "publisher": "International Business Times",
-      "url": "https://www.ibtimes.com/microsoft-emergency-iis-update-ai-assisted-hacks-3810931",
-      "published_at": "2026-12-15T21:53:50Z"
+      "title": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
+      "publisher": "BeInCrypto",
+      "url": "https://beincrypto.com/jpmorgan-microsoft-stock-focus-list-2027/?utm_source=yahoo&utm_medium=syndication",
+      "published_at": "2026-12-15T22:30:00Z"
     }
   ],
   "NVDA": [
@@ -97,34 +97,34 @@
   ],
   "GOOGL": [
     {
-      "title": "Beyond Record IPOs: IFR’s US Editor Stephen Lacey, Live at NYSE",
-      "publisher": "IPO-Edge.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/beyond-record-ipos-ifr-us-222844413.html",
-      "published_at": "2026-12-15T22:28:44Z"
-    },
-    {
-      "title": "Democratic Senators Introduce Bill To Tax AI Data Centers On Power Usage",
+      "title": "Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales",
       "publisher": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/democratic-senators-introduce-bill-to-tax-ai-data-centers-on-power-usage/cN5yLWGRaby",
-      "published_at": "2026-12-15T21:59:28Z"
+      "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-musk-spacex-beat-openai-anthropic-google-42-trillion-sales/cN56sEiRaRc",
+      "published_at": "2026-12-16T01:46:39Z"
     },
     {
-      "title": "Nvidia stock hits lowest level since May 2025",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/nvidia-stock-hits-lowest-level-since-may-2025-215840343.html",
-      "published_at": "2026-12-15T21:58:40Z"
+      "title": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
+      "publisher": "TheStreet",
+      "url": "https://www.thestreet.com/investing/buy-alphabet-micron-5-stocks-to-consider-after-the-ai-sell-off",
+      "published_at": "2026-12-16T00:31:54Z"
     },
     {
-      "title": "Is Oracle proving that the AI buildout is still alive? 'Pieces are coming together'",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/is-oracle-proving-that-the-ai-buildout-is-still-alive-pieces-are-coming-together-214723842.html",
-      "published_at": "2026-12-15T21:47:23Z"
+      "title": "What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships?",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-signaling-ai-infrastructure-001632398.html",
+      "published_at": "2026-12-16T00:16:32Z"
     },
     {
-      "title": "Oracle jumps but US stocks close down as energy shares weigh",
+      "title": "Stocks fall with energy shares, US Treasury yields dip",
       "publisher": "Reuters",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html",
-      "published_at": "2026-12-15T21:31:08Z"
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html",
+      "published_at": "2026-12-15T23:45:19Z"
+    },
+    {
+      "title": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9",
+      "published_at": "2026-12-15T22:50:56Z"
     }
   ],
   "AMZN": [
@@ -135,28 +135,28 @@
       "published_at": "2026-12-15T22:17:45Z"
     },
     {
-      "title": "Amazon, Google unlikely to dump Anthropic stock despite massive lockup expiration",
-      "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/article/amazon-google-unlikely-to-dump-anthropic-stock-despite-massive-lockup-expiration-111716797.html",
-      "published_at": "2026-12-15T11:17:16Z"
+      "title": "Amazon & Meta shares could rise before their free cash flow rebounds",
+      "publisher": "TheStreet",
+      "url": "https://www.thestreet.com/investing/amazon-meta-shares-could-rise-before-their-free-cash-flow-rebounds",
+      "published_at": "2026-12-16T02:56:41Z"
     },
     {
-      "title": "Beyond Record IPOs: IFR’s US Editor Stephen Lacey, Live at NYSE",
-      "publisher": "IPO-Edge.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/beyond-record-ipos-ifr-us-222844413.html",
-      "published_at": "2026-12-15T22:28:44Z"
-    },
-    {
-      "title": "Democratic Senators Introduce Bill To Tax AI Data Centers On Power Usage",
+      "title": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts",
       "publisher": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/democratic-senators-introduce-bill-to-tax-ai-data-centers-on-power-usage/cN5yLWGRaby",
-      "published_at": "2026-12-15T21:59:28Z"
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-reportedly-sweetens-payment-financing-terms-for-major-us-cloud-buyers-amid-chip-export-shifts/cN5ySalRab6",
+      "published_at": "2026-12-15T23:48:10Z"
     },
     {
-      "title": "What Will the AI Trade Look Like in 2027? Oracle Offers Clues",
-      "publisher": "Barrons.com",
-      "url": "https://www.barrons.com/articles/what-will-the-ai-trade-look-like-in-2027-oracle-offers-clues-1a76261b?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-15T21:40:00Z"
+      "title": "Amazon’s 30-Minute Delivery Service Spreads to 300+ US Cities",
+      "publisher": "Sourcing Journal",
+      "url": "https://wwd.com/sourcing-journal/logistics/amazon-now-30-minute-delivery-300-us-cities-same-day-shipping-1239500813/",
+      "published_at": "2026-12-15T23:07:05Z"
+    },
+    {
+      "title": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9",
+      "published_at": "2026-12-15T22:50:56Z"
     }
   ],
   "META": [
@@ -167,28 +167,28 @@
       "published_at": "2026-12-14T19:31:24Z"
     },
     {
-      "title": "Democratic Senators Introduce Bill To Tax AI Data Centers On Power Usage",
-      "publisher": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/democratic-senators-introduce-bill-to-tax-ai-data-centers-on-power-usage/cN5yLWGRaby",
-      "published_at": "2026-12-15T21:59:28Z"
+      "title": "Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg",
+      "publisher": "TheStreet",
+      "url": "https://www.thestreet.com/technology/anthropic-ceo-has-a-warning-for-jensen-huang-and-mark-zuckerberg",
+      "published_at": "2026-12-16T03:03:00Z"
     },
     {
-      "title": "Is Oracle proving that the AI buildout is still alive? 'Pieces are coming together'",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/is-oracle-proving-that-the-ai-buildout-is-still-alive-pieces-are-coming-together-214723842.html",
-      "published_at": "2026-12-15T21:47:23Z"
+      "title": "Amazon & Meta shares could rise before their free cash flow rebounds",
+      "publisher": "TheStreet",
+      "url": "https://www.thestreet.com/investing/amazon-meta-shares-could-rise-before-their-free-cash-flow-rebounds",
+      "published_at": "2026-12-16T02:56:41Z"
     },
     {
-      "title": "Oracle jumps but US stocks close down as energy shares weigh",
+      "title": "Stocks fall with energy shares, US Treasury yields dip",
       "publisher": "Reuters",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html",
-      "published_at": "2026-12-15T21:31:08Z"
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html",
+      "published_at": "2026-12-15T23:45:19Z"
     },
     {
-      "title": "Nvidia Stock Hits New Low On Relaxed Chip Financing",
-      "publisher": "Investor's Business Daily",
-      "url": "https://www.investors.com/news/technology/nvidia-stock-new-low-relaxed-chip-financing/?src=A00220&yptr=yahoo",
-      "published_at": "2026-12-15T21:16:23Z"
+      "title": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9",
+      "published_at": "2026-12-15T22:50:56Z"
     }
   ],
   "TSLA": [
@@ -205,22 +205,22 @@
       "published_at": "2026-12-15T15:36:49Z"
     },
     {
+      "title": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
+      "publisher": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/15/the-spacex-and-tesla-merger-is-no-more-which-is-the-better-buy-for-2027/",
+      "published_at": "2026-12-16T01:11:02Z"
+    },
+    {
+      "title": "Musk: Tesla Maintenance Costs Are “Already Much Lower.” That Makes Cybercab’s Cost-per-Mile Math Easier",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/musk-tesla-maintenance-costs-are-already-much-lower-that-makes-cybercabs-cost-per-mile-math-easier?ref=yahoofinance&tlnk=yf-261215-25r3hr8g",
+      "published_at": "2026-12-15T22:39:11Z"
+    },
+    {
       "title": "Tesla (TSLA) Gains As Market Dips: What You Should Know",
       "publisher": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-gains-market-dips-214504766.html",
       "published_at": "2026-12-15T21:45:04Z"
-    },
-    {
-      "title": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today’s Market",
-      "publisher": "Barrons.com",
-      "url": "https://www.barrons.com/articles/stock-movers-8909fb64?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-15T21:27:00Z"
-    },
-    {
-      "title": "Musk Thanks the EU, Which “Voted Overwhelmingly” to Approve FSD. Is Europe Worth $1 Billion a Year to Tesla?",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/musk-thanks-the-eu-which-voted-overwhelmingly-to-approve-fsd-is-europe-worth-1-billion-a-year-to-tesla?ref=yahoofinance&tlnk=yf-261215-jh27r7h3",
-      "published_at": "2026-12-15T21:20:45Z"
     }
   ],
   "AVGO": [
@@ -289,6 +289,24 @@
   ],
   "NFLX": [
     {
+      "title": "Netflix is betting big on something subscribers barely watch",
+      "publisher": "TheStreet",
+      "url": "https://www.thestreet.com/investing/netflix-live-sports-bet-subscribers-pay",
+      "published_at": "2026-12-16T03:47:00Z"
+    },
+    {
+      "title": "Why Netflix's Massive World Cup Deal Could Be a Game-Changer for Shareholders",
+      "publisher": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/15/why-netflix-s-massive-world-cup-deal-could-be-a-game-changer-for-shareholders/",
+      "published_at": "2026-12-16T03:20:02Z"
+    },
+    {
+      "title": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9",
+      "published_at": "2026-12-15T22:50:56Z"
+    },
+    {
       "title": "Netflix (NFLX) Dips More Than Broader Market: What You Should Know",
       "publisher": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-dips-more-broader-214503959.html",
@@ -299,27 +317,21 @@
       "publisher": "GuruFocus.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-stocks-fall-1-59-195152210.html",
       "published_at": "2026-12-15T19:51:52Z"
-    },
-    {
-      "title": "Netflix subscribers reveal what they’ll do if prices rise $3",
-      "publisher": "TheStreet",
-      "url": "https://www.thestreet.com/entertainment/netflix-subscribers-reveal-what-theyll-do-if-prices-rise-3",
-      "published_at": "2026-12-15T19:47:00Z"
-    },
-    {
-      "title": "Real Estate Mogul Ryan Serhant Took His Reality Show \"Owning Manhattan\" Off Netflix. Does This Suggest a Deeper Problem for the Streaming Stock?",
-      "publisher": "Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/15/real-estate-mogul-ryan-serhant-took-his-reality-show-owning-manhattan-off-netflix-does-this-suggest-a-deeper-problem-for-the-streaming-stock/",
-      "published_at": "2026-12-15T19:20:02Z"
-    },
-    {
-      "title": "Why Jefferies Urges Selectivity on Netflix (NFLX)",
-      "publisher": "Insider Monkey",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-jefferies-urges-selectivity-netflix-172036396.html",
-      "published_at": "2026-12-15T17:20:36Z"
     }
   ],
   "CRM": [
+    {
+      "title": "Marc Benioff Says AI Is Taking Off at Salesforce. So Why Is Revenue Growth About to Slow?",
+      "publisher": "Benzinga",
+      "url": "https://finance.yahoo.com/technology/ai/articles/marc-benioff-says-ai-taking-233008123.html",
+      "published_at": "2026-12-15T23:30:08Z"
+    },
+    {
+      "title": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/ais-productivity-gain-is-basically-none-after-a-1000x-spending-jump-per-gary-marcus-microsoft-has-to-prove-him-wrong?ref=yahoofinance&tlnk=yf-261215-qc495p23",
+      "published_at": "2026-12-15T22:39:16Z"
+    },
     {
       "title": "Salesforce (CRM) Ties Up With Google Cloud As Its AI Narrative Tests Value",
       "publisher": "Simply Wall St.",
@@ -337,18 +349,6 @@
       "publisher": "Investing.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/ai-top-11-stock-picks-144459362.html",
       "published_at": "2026-12-15T14:44:59Z"
-    },
-    {
-      "title": "ServiceNow's Contract Backlog Grows: Can It Sustain Revenue Growth?",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/servicenows-contract-backlog-grows-sustain-143900863.html",
-      "published_at": "2026-12-15T14:39:00Z"
-    },
-    {
-      "title": "HubSpot Rides on AI & Cloud Capabilities: Should You Buy the Stock?",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/hubspot-rides-ai-cloud-capabilities-142700531.html",
-      "published_at": "2026-12-15T14:27:00Z"
     }
   ],
   "ORCL": [
@@ -371,16 +371,16 @@
       "published_at": "2026-12-15T14:16:49Z"
     },
     {
-      "title": "Oracle stock jumps after beat on earnings and revenue",
-      "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/article/oracle-stock-jumps-after-beat-on-earnings-and-revenue-132151584.html",
-      "published_at": "2026-12-14T21:07:29Z"
-    },
-    {
       "title": "Oracle's data center secret: 70% of new AI capacity came from outside its biggest sites",
       "publisher": "Yahoo Finance",
       "url": "https://finance.yahoo.com/technology/article/oracles-data-center-secret-70-of-new-ai-capacity-came-from-outside-its-biggest-sites-152815773.html",
       "published_at": "2026-12-15T15:28:15Z"
+    },
+    {
+      "title": "Trump hosts world leaders at G20, Oracle doubles cloud revenue, Musalem says more rate hikes needed",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/trump-hosts-world-leaders-at-g20-oracle-doubles-cloud-revenue-musalem-says-more-rate-hikes-needed-152035815.html",
+      "published_at": "2026-12-15T15:20:35Z"
     }
   ],
   "ADBE": [
@@ -423,28 +423,28 @@
       "published_at": "2026-12-15T11:00:00Z"
     },
     {
+      "title": "Costco reveals what drives nearly 78% of its sales",
+      "publisher": "TheStreet",
+      "url": "https://www.thestreet.com/retail/costco-reveals-what-drives-nearly-78-of-its-sales",
+      "published_at": "2026-12-16T01:03:00Z"
+    },
+    {
+      "title": "Is Costco (COST)’s Premium Price Tag Still Worth Paying?",
+      "publisher": "Insider Monkey",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-premium-price-tag-225320310.html",
+      "published_at": "2026-12-15T22:53:20Z"
+    },
+    {
+      "title": "Costco Is Outlining a New Growth Plan. What That Means for COST Stock Investors Here.",
+      "publisher": "Barchart",
+      "url": "https://www.barchart.com/story/news/9297918/costco-is-outlining-a-new-growth-plan-what-that-means-for-cost-stock-investors-here",
+      "published_at": "2026-12-15T20:46:00Z"
+    },
+    {
       "title": "Costco promises new benefits to answer Walmart’s $120 membership",
       "publisher": "TheStreet",
       "url": "https://www.thestreet.com/retail/costco-promises-new-benefits-to-answer-walmart-120-membership",
       "published_at": "2026-12-15T15:37:00Z"
-    },
-    {
-      "title": "Costco Is Up 16% in a Year. TD Cowen Sees Another 19%",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/costco-is-up-17-in-a-year-td-cowen-sees-another-18?ref=yahoofinance&tlnk=yf-261215-m8r2285w",
-      "published_at": "2026-12-15T15:23:43Z"
-    },
-    {
-      "title": "Walmart’s Retail Media Business Grows “Between 35% and 45%” a Year. That’s What Its Rich Multiple Is Buying",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/walmart-retail-media-growth-40x-forward-pe?ref=yahoofinance&tlnk=yf-261215-p2qjgjf5",
-      "published_at": "2026-12-15T15:21:35Z"
-    },
-    {
-      "title": "Jim Cramer: Wall Street “Simply Doesn’t Trust Nvidia Anymore”",
-      "publisher": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/15/jim-cramer-wall-street-simply-doesnt-trust-nvidia-anymore/",
-      "published_at": "2026-12-15T14:27:44Z"
     }
   ],
   "JPM": [
@@ -455,28 +455,28 @@
       "published_at": "2026-12-15T15:13:53Z"
     },
     {
-      "title": "Ex-JPMorgan Advisor Claims Firm Retaliated After Harassment Complaint",
-      "publisher": "Wealth Management",
-      "url": "https://www.wealthmanagement.com/wealth-management-industry-trends/ex-jpmorgan-advisor-sues-over-harassment-firing",
-      "published_at": "2026-12-15T20:08:21Z"
+      "title": "53% Upside for Coherent? JPMorgan Thinks So, and Here’s How",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/51-upside-for-coherent-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261215-p97gvx26",
+      "published_at": "2026-12-16T01:19:07Z"
     },
     {
-      "title": "JPMorgan Sets Wall Street’s Lowest 2027 S&P 500 Target, Adds Microsoft To Top Stock List",
-      "publisher": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/jp-morgan-sets-wall-street-s-lowest-2027-s-and-p-500-target-adds-microsoft-to-top-stock-list/cN5yO6JRabH",
-      "published_at": "2026-12-15T19:13:29Z"
+      "title": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
+      "publisher": "BeInCrypto",
+      "url": "https://beincrypto.com/jpmorgan-microsoft-stock-focus-list-2027/?utm_source=yahoo&utm_medium=syndication",
+      "published_at": "2026-12-15T22:30:00Z"
     },
     {
-      "title": "AI Fear Peaks as CAPEX Continues to Surge",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ai-fear-peaks-capex-continues-183100545.html",
-      "published_at": "2026-12-15T18:31:00Z"
+      "title": "Dow Dives 786 Points as American Express, Visa Slide: Stock Market Today",
+      "publisher": "Kiplinger",
+      "url": "https://www.kiplinger.com/investing/stocks/dow-dives-786-points-as-american-express-visa-slide-stock-market-today",
+      "published_at": "2026-12-15T21:13:57Z"
     },
     {
-      "title": "Trump’s JPMorgan suit drops Jamie Dimon as defendant",
-      "publisher": "Banking Dive",
-      "url": "https://www.bankingdive.com/news/trump-jpmorgan-debanking-lawsuit-dimon-dropped-as-defendant/885923/",
-      "published_at": "2026-12-15T17:22:36Z"
+      "title": "Higher Rates Favor Bigger Players: How to Play These Hard-Hit Small Bank Stocks",
+      "publisher": "Barchart",
+      "url": "https://www.barchart.com/story/news/9297509/higher-rates-favor-bigger-players-how-to-play-these-hard-hit-small-bank-stocks",
+      "published_at": "2026-12-15T20:16:45Z"
     }
   ]
 }
