@@ -97,6 +97,12 @@
   ],
   "8306.T": [
     {
+      "title": "Tech, Media & Telecom Roundup: Market Talk",
+      "publisher": "The Wall Street Journal",
+      "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-adb085d5?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-18T11:20:00Z"
+    },
+    {
       "title": "Apex Clean Energy secures $692m for Texas and Michigan projects",
       "publisher": "Power Technology",
       "url": "https://www.power-technology.com/news/apex-clean-energy-secures-692m/",
@@ -119,15 +125,15 @@
       "publisher": "The Wall Street Journal",
       "url": "https://www.wsj.com/finance/jgb-futures-fall-tracking-declines-in-treasurys-9d4686e4?siteid=yhoof2&yptr=yahoo",
       "published_at": "2026-12-17T15:23:00Z"
-    },
-    {
-      "title": "Japan’s Biggest Banks To Launch Stablecoin Trading",
-      "publisher": "CryptoProwl",
-      "url": "https://www.cryptoprowl.com/releases/japans-biggest-banks-to-launch-stablecoin-trading-8429",
-      "published_at": "2026-12-17T14:33:00Z"
     }
   ],
   "6501.T": [
+    {
+      "title": "Is Hitachi (TSE:6501) Reasonable After A 400% Run And AI Push?",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hitachi-tse-6501-reasonable-400-140703935.html",
+      "published_at": "2026-12-18T14:07:03Z"
+    },
     {
       "title": "HTHIY vs. ITT: Which Stock Is the Better Value Option?",
       "publisher": "Zacks",
@@ -151,12 +157,6 @@
       "publisher": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/hitachi-hthiy-outperforming-other-conglomerates-134005084.html",
       "published_at": "2026-12-03T13:40:05Z"
-    },
-    {
-      "title": "Net zero rail project scrapped despite £70m in taxpayer support",
-      "publisher": "The Telegraph",
-      "url": "https://uk.finance.yahoo.com/news/net-zero-rail-project-scrapped-101101573.html",
-      "published_at": "2026-12-03T10:11:01Z"
     }
   ],
   "9432.T": [
@@ -269,6 +269,12 @@
       "published_at": "2026-12-16T19:01:28Z"
     },
     {
+      "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
+      "publisher": "Associated Press",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-losses-major-042800009.html",
+      "published_at": "2026-12-16T04:28:00Z"
+    },
+    {
       "title": "Wall Street split on ASM: UBS downgrades to Neutral, BofA names it a top pick",
       "publisher": "Investing.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-split-asm-ubs-110505442.html",
@@ -279,12 +285,6 @@
       "publisher": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/article/match-acts-inclusion-in-defense-bill-disquiets-foreign-governments-worried-about-us-oversteps-200543729.html",
       "published_at": "2026-12-12T20:05:43Z"
-    },
-    {
-      "title": "Asia stocks tumble as AI funding fears hammer chipmakers",
-      "publisher": "Investing.com",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-tumble-ai-funding-034638381.html",
-      "published_at": "2026-12-11T03:46:38Z"
     }
   ],
   "6861.T": [
@@ -321,6 +321,12 @@
   ],
   "7974.T": [
     {
+      "title": "AI Rebound Lifts Asian Stock Markets",
+      "publisher": "MT Newswires",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/ai-rebound-lifts-asian-stock-104854526.html",
+      "published_at": "2026-12-18T10:48:54Z"
+    },
+    {
       "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
       "publisher": "Yahoo Finance",
       "url": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html",
@@ -343,12 +349,6 @@
       "publisher": "Blockspace",
       "url": "https://blockspace.media/short/dario-amodei-leads-kalshi-odds-for-time-ceo-of-the-year/",
       "published_at": "2026-12-02T21:22:44Z"
-    },
-    {
-      "title": "GTA 6 Marks Biggest US Physical Game Launch Since 2023 In Unit Sales And Revenue, Says Veteran Gaming Industry Analyst Mat Piscatella",
-      "publisher": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/gta-6-marks-biggest-us-physical-game-launch-since-2023-says-mat-piscatella/cN5Tq9LR9px",
-      "published_at": "2026-12-02T18:05:16Z"
     }
   ],
   "9983.T": [
@@ -386,14 +386,14 @@
   "4519.T": [
     {
       "title": "Chugai and Frontier agree $1.046bn cancer drug discovery licensing deal",
-      "publisher": "Pharmaceutical Technology",
-      "url": "https://www.pharmaceutical-technology.com/news/chugai-frontier-1bn-cancer-drug-deal/",
+      "publisher": "Hospital Management",
+      "url": "https://www.hospitalmanagement.net/news/chugai-frontier-1bn-cancer-drug-deal/",
       "published_at": "2026-12-15T10:46:35Z"
     },
     {
       "title": "Chugai and Frontier agree $1.046bn cancer drug discovery licensing deal",
-      "publisher": "Hospital Management",
-      "url": "https://www.hospitalmanagement.net/news/chugai-frontier-1bn-cancer-drug-deal/",
+      "publisher": "Pharmaceutical Technology",
+      "url": "https://www.pharmaceutical-technology.com/news/chugai-frontier-1bn-cancer-drug-deal/",
       "published_at": "2026-12-15T10:46:35Z"
     },
     {
