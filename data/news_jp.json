@@ -1,6 +1,12 @@
 {
   "7203.T": [
     {
+      "title": "Toyota recalls 122,000 vehicles as owners await an engine fix",
+      "publisher": "TheStreet",
+      "url": "https://www.thestreet.com/automotive/toyota-recalls-122000-vehicles-as-owners-await-an-engine-fix",
+      "published_at": "2026-12-17T20:47:00Z"
+    },
+    {
       "title": "Cathie Wood, Brad Gerstner and 6 Other Big Funds Bought Tesla. It’s 27% Below Its High. Bargain or Trap?",
       "publisher": "TIKR",
       "url": "https://www.tikr.com/blog/cathie-wood-brad-gerstner-and-6-other-big-funds-bought-tesla-its-27-below-its-high-bargain-or-trap?ref=yahoofinance&tlnk=yf-261217-6phr333g",
@@ -23,12 +29,6 @@
       "publisher": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/article/hagertys-2027-bull-market-list-from-a-dodge-neon-to-a-bugatti-veyron-millennials-are-reshaping-collector-cars-175524358.html",
       "published_at": "2026-12-16T17:55:24Z"
-    },
-    {
-      "title": "These are cars set to explode in value in 2027",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/these-are-cars-set-to-explode-in-value-in-2027-165019059.html",
-      "published_at": "2026-12-16T16:50:19Z"
     }
   ],
   "6758.T": [
@@ -65,6 +65,12 @@
   ],
   "9984.T": [
     {
+      "title": "SoftBank Group Stocks Surge 11.23% as AI Rebound Sweeps Tokyo",
+      "publisher": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-group-stocks-surge-11-175658319.html",
+      "published_at": "2026-12-17T17:56:58Z"
+    },
+    {
       "title": "The Gigantic Data-Center Project That Ties Howard Lutnick to Jensen Huang",
       "publisher": "The Wall Street Journal",
       "url": "https://www.wsj.com/livecoverage/howard-lutnick-senate-hearing-nvidia-testimony/card/the-gigantic-data-center-project-that-ties-howard-lutnick-to-jensen-huang-Cj8cPpLbj2g6pQLllPqq?siteid=yhoof2&yptr=yahoo",
@@ -87,12 +93,6 @@
       "publisher": "TIKR",
       "url": "https://www.tikr.com/blog/buying-softbank-meant-getting-openai-for-free-per-paul-kedrosky-thats-how-little-markets-value-openai?ref=yahoofinance&tlnk=yf-261217-28f85655",
       "published_at": "2026-12-17T02:34:33Z"
-    },
-    {
-      "title": "SoftBank Group Stocks Jump 7.23% in Tokyo as AI Holdings Rebound With Chip Shares",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-group-stocks-jump-7-190128793.html",
-      "published_at": "2026-12-16T19:01:28Z"
     }
   ],
   "8306.T": [
@@ -257,6 +257,12 @@
   ],
   "8035.T": [
     {
+      "title": "Tokyo Electron Stocks Rise 5.88% as U.S. Fab Plans Brighten Equipment Demand",
+      "publisher": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tokyo-electron-stocks-rise-5-175630140.html",
+      "published_at": "2026-12-17T17:56:30Z"
+    },
+    {
       "title": "SoftBank Group Stocks Jump 7.23% in Tokyo as AI Holdings Rebound With Chip Shares",
       "publisher": "GuruFocus.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-group-stocks-jump-7-190128793.html",
@@ -279,12 +285,6 @@
       "publisher": "Investing.com",
       "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-tumble-ai-funding-034638381.html",
       "published_at": "2026-12-11T03:46:38Z"
-    },
-    {
-      "title": "Tokyo Electron Stocks Slide 8.03% as Nvidia Filing Doubts Hit Asian Chip Equipment Names",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tokyo-electron-stocks-slide-8-192228302.html",
-      "published_at": "2026-12-09T19:22:28Z"
     }
   ],
   "6861.T": [
@@ -386,14 +386,14 @@
   "4519.T": [
     {
       "title": "Chugai and Frontier agree $1.046bn cancer drug discovery licensing deal",
-      "publisher": "Pharmaceutical Technology",
-      "url": "https://www.pharmaceutical-technology.com/news/chugai-frontier-1bn-cancer-drug-deal/",
+      "publisher": "Hospital Management",
+      "url": "https://www.hospitalmanagement.net/news/chugai-frontier-1bn-cancer-drug-deal/",
       "published_at": "2026-12-15T10:46:35Z"
     },
     {
       "title": "Chugai and Frontier agree $1.046bn cancer drug discovery licensing deal",
-      "publisher": "Hospital Management",
-      "url": "https://www.hospitalmanagement.net/news/chugai-frontier-1bn-cancer-drug-deal/",
+      "publisher": "Pharmaceutical Technology",
+      "url": "https://www.pharmaceutical-technology.com/news/chugai-frontier-1bn-cancer-drug-deal/",
       "published_at": "2026-12-15T10:46:35Z"
     },
     {
@@ -423,12 +423,6 @@
       "published_at": "2026-12-09T15:40:03Z"
     },
     {
-      "title": "40+ organizations partner with IWBI to improve indoor air testing",
-      "publisher": "Facilities Dive",
-      "url": "https://www.facilitiesdive.com/news/40-organizations-partner-with-iwbi-to-improve-iaq-testing/876703/",
-      "published_at": "2026-12-08T16:57:42Z"
-    },
-    {
       "title": "Daikin (TSE:6367) Stock Could Be Near Fair Value On A 24% Run",
       "publisher": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/daikin-tse-6367-stock-could-071648404.html",
@@ -445,6 +439,12 @@
       "publisher": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/daikin-industries-dkily-upgraded-buy-160002410.html",
       "published_at": "2026-11-06T16:00:02Z"
+    },
+    {
+      "title": "DKILY vs. GRMN: Which Stock Is the Better Value Option?",
+      "publisher": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dkily-vs-grmn-stock-better-154003093.html",
+      "published_at": "2026-11-06T15:40:03Z"
     }
   ],
   "8058.T": [
