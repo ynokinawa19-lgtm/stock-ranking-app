@@ -65,6 +65,12 @@
   ],
   "9984.T": [
     {
+      "title": "Chamath Palihapitiya Warns AI ‘Downward Spiral’ Risks Recession — But Nvidia’s Chip Demand Defies Dot-Com Fears",
+      "publisher": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/chamath-palihapitiya-ai-downward-spiral-risks-recession-nvidia-chip-demand-defies-dot-com-fears/cNddaWbRaPJ",
+      "published_at": "2026-12-18T04:51:13Z"
+    },
+    {
       "title": "SoftBank Group Stocks Surge 11.23% as AI Rebound Sweeps Tokyo",
       "publisher": "GuruFocus.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-group-stocks-surge-11-175658319.html",
@@ -87,15 +93,27 @@
       "publisher": "Investing.com",
       "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rise-chipmaker-gains-035205001.html",
       "published_at": "2026-12-17T03:52:05Z"
-    },
-    {
-      "title": "Buying SoftBank Meant “Getting OpenAI for Free,” per Paul Kedrosky. That’s How Little Markets Value OpenAI",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/buying-softbank-meant-getting-openai-for-free-per-paul-kedrosky-thats-how-little-markets-value-openai?ref=yahoofinance&tlnk=yf-261217-28f85655",
-      "published_at": "2026-12-17T02:34:33Z"
     }
   ],
   "8306.T": [
+    {
+      "title": "Apex Clean Energy secures $692m for Texas and Michigan projects",
+      "publisher": "Power Technology",
+      "url": "https://www.power-technology.com/news/apex-clean-energy-secures-692m/",
+      "published_at": "2026-12-18T08:45:00Z"
+    },
+    {
+      "title": "Japan's MUFG, SMBC rebuild their Indonesian banks as the deposit race tightens",
+      "publisher": "IntelliNews",
+      "url": "http://www.intellinews.com/japans-mufg-smbc-rebuild-their-indonesian-banks-as-the-deposit-race-tightens/",
+      "published_at": "2026-12-18T06:06:17Z"
+    },
+    {
+      "title": "3 Japanese Bank Stocks Investors Are Watching As Rates Rise",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-japanese-bank-stocks-investors-032054310.html",
+      "published_at": "2026-12-18T03:20:54Z"
+    },
     {
       "title": "U.S. Treasury Yields Higher As Import Prices Rise, Housing Starts Remain Weak",
       "publisher": "The Wall Street Journal",
@@ -107,24 +125,6 @@
       "publisher": "CryptoProwl",
       "url": "https://www.cryptoprowl.com/releases/japans-biggest-banks-to-launch-stablecoin-trading-8429",
       "published_at": "2026-12-17T14:33:00Z"
-    },
-    {
-      "title": "The Zacks Analyst Blog Highlights Barclays, UBS Group, ING Group, Banco Santander and Deutsche Bank",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-barclays-092000115.html",
-      "published_at": "2026-12-17T09:20:00Z"
-    },
-    {
-      "title": "Beyond Wall Street: 5 European Bank Stocks Poised for Growth in 2027",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/beyond-wall-street-5-european-153900261.html",
-      "published_at": "2026-12-16T15:39:00Z"
-    },
-    {
-      "title": "The WSJ Dollar Index Rises 0.03% to 100.33",
-      "publisher": "The Wall Street Journal",
-      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-15T22:21:00Z"
     }
   ],
   "6501.T": [
@@ -386,14 +386,14 @@
   "4519.T": [
     {
       "title": "Chugai and Frontier agree $1.046bn cancer drug discovery licensing deal",
-      "publisher": "Hospital Management",
-      "url": "https://www.hospitalmanagement.net/news/chugai-frontier-1bn-cancer-drug-deal/",
+      "publisher": "Pharmaceutical Technology",
+      "url": "https://www.pharmaceutical-technology.com/news/chugai-frontier-1bn-cancer-drug-deal/",
       "published_at": "2026-12-15T10:46:35Z"
     },
     {
       "title": "Chugai and Frontier agree $1.046bn cancer drug discovery licensing deal",
-      "publisher": "Pharmaceutical Technology",
-      "url": "https://www.pharmaceutical-technology.com/news/chugai-frontier-1bn-cancer-drug-deal/",
+      "publisher": "Hospital Management",
+      "url": "https://www.hospitalmanagement.net/news/chugai-frontier-1bn-cancer-drug-deal/",
       "published_at": "2026-12-15T10:46:35Z"
     },
     {
@@ -423,6 +423,12 @@
       "published_at": "2026-12-09T15:40:03Z"
     },
     {
+      "title": "40+ organizations partner with IWBI to improve indoor air testing",
+      "publisher": "Facilities Dive",
+      "url": "https://www.facilitiesdive.com/news/40-organizations-partner-with-iwbi-to-improve-iaq-testing/876703/",
+      "published_at": "2026-12-08T16:57:42Z"
+    },
+    {
       "title": "Daikin (TSE:6367) Stock Could Be Near Fair Value On A 24% Run",
       "publisher": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/daikin-tse-6367-stock-could-071648404.html",
@@ -439,12 +445,6 @@
       "publisher": "Zacks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/daikin-industries-dkily-upgraded-buy-160002410.html",
       "published_at": "2026-11-06T16:00:02Z"
-    },
-    {
-      "title": "DKILY vs. GRMN: Which Stock Is the Better Value Option?",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dkily-vs-grmn-stock-better-154003093.html",
-      "published_at": "2026-11-06T15:40:03Z"
     }
   ],
   "8058.T": [
