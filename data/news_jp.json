@@ -1,6 +1,12 @@
 {
   "7203.T": [
     {
+      "title": "VYMI's Real Bet: 43% In Finance",
+      "publisher": "Trefis",
+      "url": "https://www.trefis.com/stock/vymi/articles/637340/1-million-in-vymi-its-biggest-stock-is-18-600-finance-429-500/2026-12-22",
+      "published_at": "2026-12-22T13:40:21Z"
+    },
+    {
       "title": "Toyota Soars 5% as Goldman Sachs Names Toyota Its Top Global Auto Pick",
       "publisher": "TIKR",
       "url": "https://www.tikr.com/blog/toyota-soars-5-as-goldman-sachs-names-toyota-its-top-global-auto-pick?ref=yahoofinance&tlnk=yf-261221-4wv23q8g",
@@ -23,12 +29,6 @@
       "publisher": "Investing.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-sees-20-profit-155401533.html",
       "published_at": "2026-12-21T15:54:01Z"
-    },
-    {
-      "title": "Capital One makes a $993 million bet it can change how Americans buy cars",
-      "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/article/capital-one-makes-a-993-million-bet-it-can-change-how-americans-buy-cars-150358360.html",
-      "published_at": "2026-12-21T15:03:58Z"
     }
   ],
   "6758.T": [
@@ -129,6 +129,12 @@
   ],
   "6501.T": [
     {
+      "title": "Is Hitachi (HTHIY) Stock Outpacing Its Conglomerates Peers This Year?",
+      "publisher": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hitachi-hthiy-stock-outpacing-conglomerates-134003205.html",
+      "published_at": "2026-12-22T13:40:03Z"
+    },
+    {
       "title": "Is Hitachi (TSE:6501) Reasonable After A 400% Run And AI Push?",
       "publisher": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/hitachi-tse-6501-reasonable-400-140703935.html",
@@ -151,12 +157,6 @@
       "publisher": "Mining Technology",
       "url": "https://www.mining-technology.com/news/toilus-hritachi-wajax-mining-fleet-deal/",
       "published_at": "2026-12-04T13:01:33Z"
-    },
-    {
-      "title": "Is Hitachi (HTHIY) Outperforming Other Conglomerates Stocks This Year?",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/hitachi-hthiy-outperforming-other-conglomerates-134005084.html",
-      "published_at": "2026-12-03T13:40:05Z"
     }
   ],
   "9432.T": [
@@ -257,10 +257,16 @@
   ],
   "8035.T": [
     {
-      "title": "Asian shares mostly fall after US approves chip exports controls on China",
-      "publisher": "Associated Press",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mostly-fall-us-041823743.html",
-      "published_at": "2026-12-22T04:18:23Z"
+      "title": "AI chip curbs passed by Congress, SpaceX lands Starship booster, Nike ends deal with Durant",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/ai-chip-curbs-passed-by-congress-spacex-lands-starship-booster-nike-ends-deal-with-durant-143854828.html",
+      "published_at": "2026-12-22T14:38:54Z"
+    },
+    {
+      "title": "House targets China's access to US chips and cloud services",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/house-targets-chinas-access-to-us-chips-and-cloud-services-142132593.html",
+      "published_at": "2026-12-22T14:21:32Z"
     },
     {
       "title": "Asia semiconductor stocks slide on fresh U.S. curbs targeting chip exports",
@@ -279,12 +285,6 @@
       "publisher": "GuruFocus.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/tokyo-electron-stocks-rise-5-175630140.html",
       "published_at": "2026-12-17T17:56:30Z"
-    },
-    {
-      "title": "SoftBank Group Stocks Jump 7.23% in Tokyo as AI Holdings Rebound With Chip Shares",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-group-stocks-jump-7-190128793.html",
-      "published_at": "2026-12-16T19:01:28Z"
     }
   ],
   "6861.T": [
@@ -449,6 +449,12 @@
   ],
   "8058.T": [
     {
+      "title": "JPMorgan opens Kinexys blockchain platform to banks in Japan",
+      "publisher": "The Paypers",
+      "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/jpmorgan-opens-kinexys-blockchain-platform-to-banks-in-japan",
+      "published_at": "2026-12-22T14:39:17Z"
+    },
+    {
       "title": "Mitsubishi launches all-new Pajero in Australia, NZ",
       "publisher": "Just Auto",
       "url": "https://www.just-auto.com/news/mitsubishi-launches-all-new-pajero-in-australia-nz/",
@@ -471,12 +477,6 @@
       "publisher": "Just Drinks",
       "url": "https://www.just-drinks.com/news/mitsubishi-invests-in-masan-groups-food-and-drinks-business/",
       "published_at": "2026-12-14T13:41:17Z"
-    },
-    {
-      "title": "Mitsubishi takes stake in Vietnam's Masan Consumer",
-      "publisher": "IntelliNews",
-      "url": "http://www.intellinews.com/mitsubishi-takes-stake-in-vietnams-masan-consumer/",
-      "published_at": "2026-12-14T01:51:14Z"
     }
   ]
 }
