@@ -1,6 +1,12 @@
 {
   "7203.T": [
     {
+      "title": "Toyota Soars 5% as Goldman Sachs Names Toyota Its Top Global Auto Pick",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/toyota-soars-5-as-goldman-sachs-names-toyota-its-top-global-auto-pick?ref=yahoofinance&tlnk=yf-261221-4wv23q8g",
+      "published_at": "2026-12-21T22:07:44Z"
+    },
+    {
       "title": "General Motors Soars 6% as Goldman Sachs Favors GM, Sees 20% Auto Profit Jump in 2027",
       "publisher": "TIKR",
       "url": "https://www.tikr.com/blog/general-motors-soars-6-as-goldman-sachs-favors-gm-sees-20-auto-profit-jump-in-2027?ref=yahoofinance&tlnk=yf-261221-v9p8vw77",
@@ -23,15 +29,21 @@
       "publisher": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/article/capital-one-makes-a-993-million-bet-it-can-change-how-americans-buy-cars-150358360.html",
       "published_at": "2026-12-21T15:03:58Z"
-    },
-    {
-      "title": "Toyota recalls 122,000 vehicles as owners await an engine fix",
-      "publisher": "TheStreet",
-      "url": "https://www.thestreet.com/automotive/toyota-recalls-122000-vehicles-as-owners-await-an-engine-fix",
-      "published_at": "2026-12-17T20:47:00Z"
     }
   ],
   "6758.T": [
+    {
+      "title": "Tamron shares plunge 17% after Sony scraps takeover proposal",
+      "publisher": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tamron-shares-plunge-17-sony-024421371.html",
+      "published_at": "2026-12-22T02:44:21Z"
+    },
+    {
+      "title": "Sony will receive $500 million in tariff refunds, but a judge says it won’t have to give any to PS5 customers who paid hundreds more for the console",
+      "publisher": "Fortune",
+      "url": "https://finance.yahoo.com/economy/policy/articles/sony-receive-500-million-tariff-210157503.html",
+      "published_at": "2026-12-21T21:01:57Z"
+    },
     {
       "title": "Here's who gets paid when Avengers: Doomsday hits theaters",
       "publisher": "Yahoo Finance Video",
@@ -49,21 +61,15 @@
       "publisher": "Fortune",
       "url": "https://finance.yahoo.com/economy/articles/ranjay-gulati-studied-three-global-130000410.html",
       "published_at": "2026-12-16T13:00:00Z"
-    },
-    {
-      "title": "Sony (SONY) Falls More Steeply Than Broader Market: What Investors Need to Know",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sony-sony-falls-more-steeply-220003952.html",
-      "published_at": "2026-12-15T22:00:03Z"
-    },
-    {
-      "title": "GTA VI Online & PS Plus Pricing Power Sony Group Corporation’s (SONY) Outperformance",
-      "publisher": "Insider Monkey",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/gta-vi-online-ps-plus-154936958.html",
-      "published_at": "2026-12-10T15:49:36Z"
     }
   ],
   "9984.T": [
+    {
+      "title": "Japan Inc's $160bn overseas borrowing binge runs into a sliding yen",
+      "publisher": "IntelliNews",
+      "url": "http://www.intellinews.com/japan-incs-160bn-overseas-borrowing-binge-runs-into-a-sliding-yen/",
+      "published_at": "2026-12-22T01:51:25Z"
+    },
     {
       "title": "SoftBank Stock Jumps 6.9% as Arm's Rally Lifts a $180 Billion Stake",
       "publisher": "GuruFocus.com",
@@ -87,12 +93,6 @@
       "publisher": "GuruFocus.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-group-stocks-surge-11-175658319.html",
       "published_at": "2026-12-17T17:56:58Z"
-    },
-    {
-      "title": "Asian Exchanges Mixed at Thursday's Close as Investors Weigh Recent Tech Deals",
-      "publisher": "MT Newswires",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-exchanges-mixed-thursday-apos-114302180.html",
-      "published_at": "2026-12-17T11:43:02Z"
     }
   ],
   "8306.T": [
@@ -257,6 +257,12 @@
   ],
   "8035.T": [
     {
+      "title": "Congress Passes Bills to Curb China's Access to AI Chips",
+      "publisher": "Bloomberg",
+      "url": "https://finance.yahoo.com/video/congress-passes-bills-curb-chinas-222108053.html",
+      "published_at": "2026-12-21T22:21:08Z"
+    },
+    {
       "title": "Tokyo Electron Stocks Rise 5.88% as U.S. Fab Plans Brighten Equipment Demand",
       "publisher": "GuruFocus.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/tokyo-electron-stocks-rise-5-175630140.html",
@@ -267,12 +273,6 @@
       "publisher": "GuruFocus.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-group-stocks-jump-7-190128793.html",
       "published_at": "2026-12-16T19:01:28Z"
-    },
-    {
-      "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
-      "publisher": "Associated Press",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-losses-major-042800009.html",
-      "published_at": "2026-12-16T04:28:00Z"
     },
     {
       "title": "Wall Street split on ASM: UBS downgrades to Neutral, BofA names it a top pick",
