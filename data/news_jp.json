@@ -1,6 +1,18 @@
 {
   "7203.T": [
     {
+      "title": "Toyota global sales fall for 10th straight month on China weakness",
+      "publisher": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/toyota-global-sales-fall-10th-055335255.html",
+      "published_at": "2026-12-24T05:53:35Z"
+    },
+    {
+      "title": "Nissan shares jump 13% on revived Honda merger, Toyota tie-up reports",
+      "publisher": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nissan-shares-jump-13-revived-054036416.html",
+      "published_at": "2026-12-24T05:40:36Z"
+    },
+    {
       "title": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
       "publisher": "Reuters",
       "url": "https://finance.yahoo.com/news/nissan-shares-surge-most-2-004541467.html",
@@ -17,21 +29,15 @@
       "publisher": "IntelliNews",
       "url": "http://www.intellinews.com/nissan-opens-engine-talks-with-toyota-in-japan-weighs-stake/",
       "published_at": "2026-12-23T20:51:26Z"
-    },
-    {
-      "title": "Toyota's 10 Million Vehicle Bet Reveals a Surprising Strategy",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/toyotas-10-million-vehicle-bet-201532272.html",
-      "published_at": "2026-12-23T20:15:32Z"
-    },
-    {
-      "title": "Honda or Toyota: Can Nissan deal happen this time and which is more likely?",
-      "publisher": "Investing.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/honda-toyota-nissan-deal-happen-195736922.html",
-      "published_at": "2026-12-23T19:57:36Z"
     }
   ],
   "6758.T": [
+    {
+      "title": "Zacks Industry Outlook Highlights Sony and LiveOne",
+      "publisher": "Zacks",
+      "url": "https://finance.yahoo.com/media-advertising/articles/zacks-industry-outlook-highlights-sony-054900886.html",
+      "published_at": "2026-12-24T05:49:00Z"
+    },
     {
       "title": "GameStop vs. MercadoLibre: Which Stock Is a Better Buy for 2027?",
       "publisher": "Motley Fool",
@@ -55,15 +61,15 @@
       "publisher": "Fortune",
       "url": "https://finance.yahoo.com/economy/policy/articles/sony-receive-500-million-tariff-210157503.html",
       "published_at": "2026-12-21T21:01:57Z"
-    },
-    {
-      "title": "Here's who gets paid when Avengers: Doomsday hits theaters",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/heres-gets-paid-avengers-doomsday-120000128.html",
-      "published_at": "2026-12-17T12:00:00Z"
     }
   ],
   "9984.T": [
+    {
+      "title": "Shares advance on US-China trade truce extension and oil prices fall",
+      "publisher": "Associated Press",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-us-china-050347111.html",
+      "published_at": "2026-12-24T05:03:47Z"
+    },
     {
       "title": "Opinion: Some AI Companies Will Make Profit “Big Time” Next Year, per Masayoshi Son. Anthropic Has to Prove It",
       "publisher": "TIKR",
@@ -87,12 +93,6 @@
       "publisher": "IntelliNews",
       "url": "http://www.intellinews.com/japan-incs-160bn-overseas-borrowing-binge-runs-into-a-sliding-yen/",
       "published_at": "2026-12-22T01:51:25Z"
-    },
-    {
-      "title": "SoftBank Stock Jumps 6.9% as Arm's Rally Lifts a $180 Billion Stake",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-stock-jumps-6-9-192632392.html",
-      "published_at": "2026-12-21T19:26:32Z"
     }
   ],
   "8306.T": [
@@ -257,6 +257,12 @@
   ],
   "8035.T": [
     {
+      "title": "Shares advance on US-China trade truce extension and oil prices fall",
+      "publisher": "Associated Press",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-us-china-050347111.html",
+      "published_at": "2026-12-24T05:03:47Z"
+    },
+    {
       "title": "Explainer-After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
       "publisher": "Reuters",
       "url": "https://finance.yahoo.com/news/explainer-nvidia-scandal-trump-must-174658135.html",
@@ -279,12 +285,6 @@
       "publisher": "Yahoo Finance Video",
       "url": "https://finance.yahoo.com/video/house-targets-chinas-access-to-us-chips-and-cloud-services-142132593.html",
       "published_at": "2026-12-22T14:21:32Z"
-    },
-    {
-      "title": "Asia semiconductor stocks slide on fresh U.S. curbs targeting chip exports",
-      "publisher": "Investing.com",
-      "url": "https://finance.yahoo.com/technology/articles/asia-semiconductor-stocks-slide-fresh-035504988.html",
-      "published_at": "2026-12-22T03:55:04Z"
     }
   ],
   "6861.T": [
