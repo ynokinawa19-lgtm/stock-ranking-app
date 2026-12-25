@@ -1,6 +1,12 @@
 {
   "AAPL": [
     {
+      "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html",
+      "published_at": "2026-12-24T18:24:43Z"
+    },
+    {
       "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St.",
       "publisher": "Yahoo Finance Video",
       "url": "https://finance.yahoo.com/video/dow-back-above-50k-huang-returns-to-the-public-eye-bridging-the-gap-between-ai-and-main-st-150721877.html",
@@ -19,16 +25,10 @@
       "published_at": "2026-12-24T14:45:00Z"
     },
     {
-      "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-sees-38-upside-173844265.html",
-      "published_at": "2026-12-24T17:38:44Z"
-    },
-    {
-      "title": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-bold-google-stock-173828266.html",
-      "published_at": "2026-12-24T17:38:28Z"
+      "title": "Prediction: A $12,000 Investment in Apple Now Will Be Worth This Much by the End of 2027",
+      "publisher": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/24/prediction-a-usd12-000-investment-in-apple-now-will-be-worth-this-much-by-the-end-of-2027/",
+      "published_at": "2026-12-24T21:57:02Z"
     }
   ],
   "MSFT": [
@@ -39,60 +39,60 @@
       "published_at": "2026-12-24T14:57:02Z"
     },
     {
-      "title": "Own Amazon For Anthropic? Its Stock Has Paid Little",
-      "publisher": "Trefis",
-      "url": "https://www.trefis.com/stock/amzn/articles/638282/own-amazon-for-anthropic-its-stock-has-paid-little/2026-12-24",
-      "published_at": "2026-12-24T17:35:04Z"
+      "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
+      "publisher": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM",
+      "published_at": "2026-12-24T23:27:17Z"
     },
     {
-      "title": "OpenAI's Latest Experiment Takes a Surprising Turn",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/technology/ai/articles/openais-latest-experiment-takes-surprising-164618673.html",
-      "published_at": "2026-12-24T16:46:18Z"
+      "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+      "publisher": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/",
+      "published_at": "2026-12-24T22:08:42Z"
     },
     {
-      "title": "Microsoft Has More Demand Than It Can Supply",
-      "publisher": "Trefis",
-      "url": "https://www.trefis.com/stock/msft/articles/638431/microsoft-has-more-demand-than-it-can-supply/2026-12-24",
-      "published_at": "2026-12-24T16:35:28Z"
+      "title": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio.",
+      "publisher": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/24/big-tech-is-dragging-the-market-lower-heres-why-that-matters-for-your-etf-portfolio/",
+      "published_at": "2026-12-24T21:57:02Z"
     },
     {
-      "title": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth",
-      "publisher": "Insider Monkey",
-      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-outperforms-ai-160810385.html",
-      "published_at": "2026-12-24T16:08:10Z"
+      "title": "Why Microsoft (MSFT) Outpaced the Stock Market Today",
+      "publisher": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-microsoft-msft-outpaced-stock-214503598.html",
+      "published_at": "2026-12-24T21:45:03Z"
     }
   ],
   "NVDA": [
+    {
+      "title": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/investors-shouldnt-obsess-over-ceos-look-at-nvidia-and-american-express-183727717.html",
+      "published_at": "2026-12-24T18:37:27Z"
+    },
+    {
+      "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
+      "published_at": "2026-12-24T18:35:40Z"
+    },
+    {
+      "title": "Trump says he'll sign sweeping AI chips export bill: Report",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
+      "published_at": "2026-12-24T18:33:42Z"
+    },
+    {
+      "title": "Trump says he will sign the chip export bill. Will that reveal more Nvidias?",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/trump-says-he-will-sign-the-chip-export-bill-will-that-reveal-more-nvidias-182918658.html",
+      "published_at": "2026-12-24T18:29:18Z"
+    },
     {
       "title": "Nvidia's 2026: A roller coaster of record highs and damaging lows",
       "publisher": "Yahoo Finance",
       "url": "https://finance.yahoo.com/technology/article/nvidias-2026-a-roller-coaster-of-record-highs-and-damaging-lows-160000325.html",
       "published_at": "2026-12-24T16:00:00Z"
-    },
-    {
-      "title": "Bradley Tusk wants Jensen Huang out, and Mohamed El-Erian says the Nvidia CEO should stop talking",
-      "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/article/bradley-tusk-wants-jensen-huang-out-and-mohamed-el-erian-says-the-nvidia-ceo-should-stop-talking-150759489.html",
-      "published_at": "2026-12-24T13:32:53Z"
-    },
-    {
-      "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St.",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/dow-back-above-50k-huang-returns-to-the-public-eye-bridging-the-gap-between-ai-and-main-st-150721877.html",
-      "published_at": "2026-12-24T15:07:21Z"
-    },
-    {
-      "title": "Is Nvidia's Jensen Huang camera-ready after his controversial return?",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/nvidias-jensen-huang-camera-ready-150000378.html",
-      "published_at": "2026-12-24T15:00:00Z"
-    },
-    {
-      "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
-      "publisher": "Yahoo Finance Video",
-      "url": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html",
-      "published_at": "2026-12-24T14:57:02Z"
     }
   ],
   "GOOGL": [
@@ -103,28 +103,28 @@
       "published_at": "2026-12-24T14:57:02Z"
     },
     {
-      "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-sees-38-upside-173844265.html",
-      "published_at": "2026-12-24T17:38:44Z"
+      "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+      "publisher": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/",
+      "published_at": "2026-12-24T22:08:42Z"
     },
     {
-      "title": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-bold-google-stock-173828266.html",
-      "published_at": "2026-12-24T17:38:28Z"
+      "title": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio.",
+      "publisher": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/24/big-tech-is-dragging-the-market-lower-heres-why-that-matters-for-your-etf-portfolio/",
+      "published_at": "2026-12-24T21:57:02Z"
     },
     {
-      "title": "Alphabet Stock: Dan Ives Sees $400 Ahead as Google's AI Chip Business Takes Off",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-dan-ives-sees-173821249.html",
-      "published_at": "2026-12-24T17:38:21Z"
+      "title": "Alphabet Inc. (GOOG) Exceeds Market Returns: Some Facts to Consider",
+      "publisher": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-exceeds-market-214505246.html",
+      "published_at": "2026-12-24T21:45:05Z"
     },
     {
-      "title": "How Long Has The KOMP ETF Taken To Recover?",
-      "publisher": "Trefis",
-      "url": "https://www.trefis.com/stock/komp/articles/638374/how-long-has-state-street-s-komp-etf-taken-to-recover/2026-12-24",
-      "published_at": "2026-12-24T16:45:05Z"
+      "title": "Alphabet (GOOGL) Outpaces Stock Market Gains: What You Should Know",
+      "publisher": "Zacks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-outpaces-stock-market-214505983.html",
+      "published_at": "2026-12-24T21:45:05Z"
     }
   ],
   "AMZN": [
@@ -135,28 +135,28 @@
       "published_at": "2026-12-24T14:27:56Z"
     },
     {
-      "title": "Amazon and Uber Get Legal Relief Over NYC Delivery Rules",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/economy/policy/articles/amazon-uber-legal-relief-over-173841454.html",
-      "published_at": "2026-12-24T17:38:41Z"
+      "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
+      "publisher": "TheStreet",
+      "url": "https://www.thestreet.com/retail/amazon-walmart-netflix-face-15-minute-customer-service-deadline-ai-chatbot",
+      "published_at": "2026-12-25T00:00:00Z"
     },
     {
-      "title": "Own Amazon For Anthropic? Its Stock Has Paid Little",
-      "publisher": "Trefis",
-      "url": "https://www.trefis.com/stock/amzn/articles/638282/own-amazon-for-anthropic-its-stock-has-paid-little/2026-12-24",
-      "published_at": "2026-12-24T17:35:04Z"
+      "title": "Beloved toy retailer's comeback draws cheers from billionaire twins",
+      "publisher": "TheStreet",
+      "url": "https://www.thestreet.com/crypto/retail/beloved-toy-retailers-comeback-draws-cheers-from-billionaire-twins",
+      "published_at": "2026-12-24T20:00:00Z"
     },
     {
-      "title": "Meta’s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure",
-      "publisher": "Insider Monkey",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/meta-muse-integration-positions-shopify-164717724.html",
-      "published_at": "2026-12-24T16:47:17Z"
+      "title": "If You Invest $1,000 in Amazon Stock Right Now, Here's What It Could Be Worth in 2036.",
+      "publisher": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/24/if-you-invest-usd1-000-in-amazon-stock-right-now-here-s-what-it-could-be-worth-in-2036/",
+      "published_at": "2026-12-24T18:39:02Z"
     },
     {
-      "title": "Microsoft Has More Demand Than It Can Supply",
-      "publisher": "Trefis",
-      "url": "https://www.trefis.com/stock/msft/articles/638431/microsoft-has-more-demand-than-it-can-supply/2026-12-24",
-      "published_at": "2026-12-24T16:35:28Z"
+      "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
+      "published_at": "2026-12-24T18:35:40Z"
     }
   ],
   "META": [
@@ -167,28 +167,28 @@
       "published_at": "2026-12-24T14:57:02Z"
     },
     {
+      "title": "Shopify Stock Is 74 Cents From a Record at 109 Times Earnings. Time to Take Profits?",
+      "publisher": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/24/shopify-stock-is-74-cents-from-a-record-at-109-times-earnings-time-to-take-profits/",
+      "published_at": "2026-12-24T21:02:44Z"
+    },
+    {
+      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+      "publisher": "Reuters",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
+      "published_at": "2026-12-24T18:26:07Z"
+    },
+    {
+      "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html",
+      "published_at": "2026-12-24T18:24:43Z"
+    },
+    {
       "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
       "publisher": "GuruFocus.com",
       "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-sees-38-upside-173844265.html",
       "published_at": "2026-12-24T17:38:44Z"
-    },
-    {
-      "title": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-bold-google-stock-173828266.html",
-      "published_at": "2026-12-24T17:38:28Z"
-    },
-    {
-      "title": "Worrying News For Meta Stock Fans",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/worrying-news-meta-stock-fans-173740537.html",
-      "published_at": "2026-12-24T17:37:40Z"
-    },
-    {
-      "title": "Sector Update: Tech Stocks Mixed Thursday Afternoon",
-      "publisher": "MT Newswires",
-      "url": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-mixed-thursday-165842504.html",
-      "published_at": "2026-12-24T16:58:42Z"
     }
   ],
   "TSLA": [
@@ -225,66 +225,66 @@
   ],
   "AVGO": [
     {
-      "title": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension",
+      "title": "This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
+      "publisher": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt",
+      "published_at": "2026-12-24T22:36:22Z"
+    },
+    {
+      "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
       "publisher": "Motley Fool",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-midday-dec-24-markets-rally-on-u-s-china-trade-truce-extension/",
-      "published_at": "2026-12-24T17:40:05Z"
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/",
+      "published_at": "2026-12-24T22:24:47Z"
     },
     {
-      "title": "Michael Burry Bets Big on Broadcom Stock After Rival Exit",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bets-big-broadcom-173847280.html",
-      "published_at": "2026-12-24T17:38:47Z"
+      "title": "Explainer-Here's what's in the China chip curbs bill Trump will sign",
+      "publisher": "Reuters",
+      "url": "https://finance.yahoo.com/news/explainer-tougher-curbs-ai-chip-185447554.html",
+      "published_at": "2026-12-24T21:48:42Z"
     },
     {
-      "title": "Michael Burry Buys Broadcom Stock, Calling It a 'Natural Winner' in AI",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-buys-broadcom-stock-173700473.html",
-      "published_at": "2026-12-24T17:37:00Z"
+      "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+      "publisher": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/",
+      "published_at": "2026-12-24T21:20:02Z"
     },
     {
-      "title": "Broadcom's Latest Upgrade Reveals an Overlooked Strength",
-      "publisher": "GuruFocus.com",
-      "url": "https://finance.yahoo.com/technology/ai/articles/broadcoms-latest-upgrade-reveals-overlooked-164821112.html",
-      "published_at": "2026-12-24T16:48:21Z"
-    },
-    {
-      "title": "$100,000 In ILCG Became $461,000. Could You Hold?",
-      "publisher": "Trefis",
-      "url": "https://www.trefis.com/stock/ilcg/articles/638351/100-000-in-ilcg-growth-etf-became-461-000-could-you-hold/2026-12-24",
-      "published_at": "2026-12-24T16:40:05Z"
+      "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
+      "published_at": "2026-12-24T18:35:40Z"
     }
   ],
   "AMD": [
     {
-      "title": "AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year",
-      "publisher": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/24/amd-ceo-lisa-su-sold-40000-shares-at-about-411-this-month-now-the-stock-trades-near-490-and-is-up-129-this-year/",
-      "published_at": "2026-12-24T15:51:04Z"
-    },
-    {
-      "title": "‘Obsolete in 15 Minutes,’ Says Donald Trump of NVIDIA’s Blackwell Chips. The Stock Has Surged 15% in a Week as He Pushes Back on a Chip Export Bill",
-      "publisher": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/24/obsolete-in-15-minutes-says-donald-trump-of-nvidias-blackwell-chips-the-stock-has-surged-15-in-a-week-as-he-pushes-back-on-a-chip-export-bill/",
-      "published_at": "2026-12-24T14:53:52Z"
-    },
-    {
-      "title": "Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver?",
+      "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
       "publisher": "Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/24/wall-street-expects-amd-stock-to-jump-33-by-the-end-of-2027-can-it-deliver/",
-      "published_at": "2026-12-24T14:50:02Z"
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/",
+      "published_at": "2026-12-24T22:24:47Z"
     },
     {
-      "title": "What Is Broadcom No Longer Telling You?",
-      "publisher": "Trefis",
-      "url": "https://www.trefis.com/stock/avgo/articles/638289/what-is-broadcom-no-longer-telling-you/2026-12-24",
-      "published_at": "2026-12-24T14:41:40Z"
+      "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
+      "publisher": "TheStreet",
+      "url": "https://www.thestreet.com/investing/stocks/jim-cramer-splits-nvidia-amd-stocks-ceo-warning",
+      "published_at": "2026-12-24T22:17:00Z"
     },
     {
-      "title": "Prediction: The Biggest Stock Market Surprise of 2027 Could Be AMD",
-      "publisher": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/24/prediction-the-biggest-stock-market-surprise-of-2027-could-be-amd/",
-      "published_at": "2026-12-24T14:33:47Z"
+      "title": "Explainer-Here's what's in the China chip curbs bill Trump will sign",
+      "publisher": "Reuters",
+      "url": "https://finance.yahoo.com/news/explainer-tougher-curbs-ai-chip-185447554.html",
+      "published_at": "2026-12-24T21:48:42Z"
+    },
+    {
+      "title": "Trump Reportedly Backs Down From Veto Threat On Sweeping Chip Export Bill: Rare-Earth Stocks Rebound",
+      "publisher": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/trump-reportedly-backs-down-from-veto-threat-on-sweeping-chip-export-bill-rare-earth-stocks-rebound/cNdld1ARaJA",
+      "published_at": "2026-12-24T20:36:18Z"
+    },
+    {
+      "title": "Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So What’s Left for Nvidia’s Margins?",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/nvidia-reportedly-gave-spacex-bigger-rebates-in-some-quarters-than-all-other-customers-combined-so-whats-left-for-nvidias-margins?ref=yahoofinance&tlnk=yf-261224-fc69w7w4",
+      "published_at": "2026-12-24T18:50:55Z"
     }
   ],
   "NFLX": [
@@ -293,6 +293,12 @@
       "publisher": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/article/everything-thats-gone-wrong-for-netflix-this-year-165103693.html",
       "published_at": "2026-12-24T16:51:03Z"
+    },
+    {
+      "title": "Is Netflix Stock Cheap Right Now?",
+      "publisher": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/24/is-netflix-stock-cheap-right-now/",
+      "published_at": "2026-12-24T20:11:01Z"
     },
     {
       "title": "Netflix World Cup deal sparks 'paywall' backlash in Washington",
@@ -311,15 +317,21 @@
       "publisher": "Insider Monkey",
       "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-vs-wall-street-125410113.html",
       "published_at": "2026-12-24T12:54:10Z"
-    },
-    {
-      "title": "The Trade Desk Lost 59% in 2026 While Amazon Gained 20.5%. Is It Time to Sell, or Load Up?",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/the-trade-desk-lost-59-in-2026-while-amazon-gained-20-5-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261224-f4vxc83h",
-      "published_at": "2026-12-24T12:23:08Z"
     }
   ],
   "CRM": [
+    {
+      "title": "Blancato Reverses His Salesforce Pick Over Software Disruption Fears",
+      "publisher": " TheStreet",
+      "url": "https://finance.yahoo.com/video/blancato-reverses-salesforce-pick-over-183814610.html",
+      "published_at": "2026-12-24T18:38:14Z"
+    },
+    {
+      "title": "Will Oracle Stock Recover After Losing Half Its Value?",
+      "publisher": "Trefis",
+      "url": "https://www.trefis.com/stock/orcl/articles/638423/will-oracle-stock-recover-after-losing-half-its-value/2026-12-24",
+      "published_at": "2026-12-24T18:05:04Z"
+    },
     {
       "title": "Is Salesforce Stock Still Worth Holding?",
       "publisher": "Trefis",
@@ -337,21 +349,21 @@
       "publisher": "Insider Monkey",
       "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-vs-wall-street-125410113.html",
       "published_at": "2026-12-24T12:54:10Z"
-    },
-    {
-      "title": "Salesforce (CRM): Soros Bought Near $229, and the Stock Is Now Near $154",
-      "publisher": "Insider Monkey",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-soros-bought-near-124131084.html",
-      "published_at": "2026-12-24T12:41:31Z"
-    },
-    {
-      "title": "ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/servicenow-is-down-46-5-in-2026-while-revenue-grew-20-5-its-gross-margin-explains-why?ref=yahoofinance&tlnk=yf-261224-vw4v692c",
-      "published_at": "2026-12-24T12:24:16Z"
     }
   ],
   "ORCL": [
+    {
+      "title": "Oracle Stock Rises With $638 Billion in Contracts. When Does the Cash Arrive?",
+      "publisher": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-rises-638-billion-191745607.html",
+      "published_at": "2026-12-24T19:17:45Z"
+    },
+    {
+      "title": "Will Oracle Stock Recover After Losing Half Its Value?",
+      "publisher": "Trefis",
+      "url": "https://www.trefis.com/stock/orcl/articles/638423/will-oracle-stock-recover-after-losing-half-its-value/2026-12-24",
+      "published_at": "2026-12-24T18:05:04Z"
+    },
     {
       "title": "Sam Altman Wants a Federal Agency to Cap How Smart AI Can Get",
       "publisher": "24/7 Wall St.",
@@ -369,21 +381,15 @@
       "publisher": "Trefis",
       "url": "https://www.trefis.com/stock/hpe/articles/638266/is-hpe-stock-paying-you-enough-for-its-swings/2026-12-24",
       "published_at": "2026-12-24T13:20:14Z"
-    },
-    {
-      "title": "A $90 Billion Computing Bill Could Push OpenAI Into Its IPO",
-      "publisher": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/24/a-90-billion-computing-bill-could-push-openai-into-its-ipo/",
-      "published_at": "2026-12-24T13:13:18Z"
-    },
-    {
-      "title": "Earnings Calendar and Analysis for This Week",
-      "publisher": "Kiplinger",
-      "url": "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks",
-      "published_at": "2026-12-24T11:48:43Z"
     }
   ],
   "ADBE": [
+    {
+      "title": "AI Commerce Tools Could Be A Game Changer For Adobe (ADBE)",
+      "publisher": "Simply Wall St.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-commerce-tools-could-game-180911231.html",
+      "published_at": "2026-12-24T18:09:11Z"
+    },
     {
       "title": "Is Salesforce Stock Still Worth Holding?",
       "publisher": "Trefis",
@@ -407,15 +413,15 @@
       "publisher": "24/7 Wall St.",
       "url": "https://247wallst.com/investing/2026/12/23/figma-stock-went-from-122-to-14-in-under-17-months/",
       "published_at": "2026-12-23T15:38:47Z"
-    },
-    {
-      "title": "My personal AI assistant booked a Thanksgiving morning tee time, and I will never book one myself again",
-      "publisher": "Fortune",
-      "url": "https://finance.yahoo.com/technology/ai/articles/personal-ai-assistant-booked-thanksgiving-120000870.html",
-      "published_at": "2026-12-23T12:00:00Z"
     }
   ],
   "COST": [
+    {
+      "title": "Costco gives members a whole new way to shop",
+      "publisher": "TheStreet",
+      "url": "https://www.thestreet.com/retail/costco-adds-doordash-uber-eats-partners-reshapes-member-experience",
+      "published_at": "2026-12-24T19:07:00Z"
+    },
     {
       "title": "Value ETF IUSV Nearly Tripled $100,000 In 10 Years",
       "publisher": "Trefis",
@@ -439,12 +445,6 @@
       "publisher": "24/7 Wall St.",
       "url": "https://247wallst.com/investing/2026/12/24/shareholder-lawsuit-alleges-jeff-bezos-sold-nearly-37-billion-of-amazon-stock-at-prices-inflated-by-prime-dark-patterns/",
       "published_at": "2026-12-24T12:37:08Z"
-    },
-    {
-      "title": "Costco vs. Target: Which Retail Stock Is the Better Bet for 2027?",
-      "publisher": "Zacks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/costco-vs-target-retail-stock-111400598.html",
-      "published_at": "2026-12-24T11:14:00Z"
     }
   ],
   "JPM": [
