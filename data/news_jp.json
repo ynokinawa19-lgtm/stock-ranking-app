@@ -65,6 +65,18 @@
   ],
   "9984.T": [
     {
+      "title": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
+      "publisher": "Investing.com",
+      "url": "https://finance.yahoo.com/technology/ai/articles/softbank-puts-ai-data-center-042205341.html",
+      "published_at": "2026-12-25T04:22:05Z"
+    },
+    {
+      "title": "Nikkei falls as chipmaking shares track U.S. declines; China stocks retreat",
+      "publisher": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/nikkei-falls-chipmaking-shares-track-035003996.html",
+      "published_at": "2026-12-25T03:50:03Z"
+    },
+    {
       "title": "Starlink’s Next-Gen Phone Satellites Promise “100x the Data Density.” That’s a Big Problem for AST SpaceMobile",
       "publisher": "TIKR",
       "url": "https://www.tikr.com/blog/starlinks-next-gen-phone-satellites-promise-100x-the-data-density-thats-a-big-problem-for-ast-spacemobile?ref=yahoofinance&tlnk=yf-261224-9979fh28",
@@ -81,18 +93,6 @@
       "publisher": "TIKR",
       "url": "https://www.tikr.com/blog/starlink-mobile-v2-promises-softbank-users-native-calls-high-speed-apps-streaming-will-verizon-and-att-have-to-sign-up-too?ref=yahoofinance&tlnk=yf-261224-7mmh6875",
       "published_at": "2026-12-24T16:51:54Z"
-    },
-    {
-      "title": "Sam Altman Wants a Federal Agency to Cap How Smart AI Can Get",
-      "publisher": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/24/sam-altman-wants-a-federal-agency-to-cap-how-smart-ai-can-get/",
-      "published_at": "2026-12-24T15:23:52Z"
-    },
-    {
-      "title": "Opinion: Some AI Companies Will Make Profit “Big Time” Next Year, per Masayoshi Son. Anthropic Has to Prove It",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/opinion-some-ai-companies-will-make-profit-big-time-next-year-per-masayoshi-son-anthropic-has-to-prove-it?ref=yahoofinance&tlnk=yf-261223-9g2x5x9r",
-      "published_at": "2026-12-23T14:55:50Z"
     }
   ],
   "8306.T": [
@@ -225,6 +225,12 @@
   ],
   "4063.T": [
     {
+      "title": "China hits Japanese-owned firms with $77mn fines over unlicensed gallium exports",
+      "publisher": "IntelliNews",
+      "url": "http://www.intellinews.com/china-hits-japanese-owned-firms-with-77mn-fines-over-unlicensed-gallium-exports/",
+      "published_at": "2026-12-25T03:36:11Z"
+    },
+    {
       "title": "3 Stocks Investors Are Watching As Rare Earth Export Risks Hit Tech Supply Chains",
       "publisher": "Simply Wall St.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-investors-watching-rare-221059801.html",
@@ -247,12 +253,6 @@
       "publisher": "Associated Press",
       "url": "https://finance.yahoo.com/technology/articles/japan-protests-china-slaps-measures-094505790.html",
       "published_at": "2026-09-08T09:45:05Z"
-    },
-    {
-      "title": "Lower Oil Prices Raise Asian Stock Markets",
-      "publisher": "MT Newswires",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/lower-oil-prices-raise-asian-103648061.html",
-      "published_at": "2026-07-27T10:36:48Z"
     }
   ],
   "8035.T": [
@@ -386,14 +386,14 @@
   "4519.T": [
     {
       "title": "Chugai and Frontier agree $1.046bn cancer drug discovery licensing deal",
-      "publisher": "Pharmaceutical Technology",
-      "url": "https://www.pharmaceutical-technology.com/news/chugai-frontier-1bn-cancer-drug-deal/",
+      "publisher": "Hospital Management",
+      "url": "https://www.hospitalmanagement.net/news/chugai-frontier-1bn-cancer-drug-deal/",
       "published_at": "2026-12-15T10:46:35Z"
     },
     {
       "title": "Chugai and Frontier agree $1.046bn cancer drug discovery licensing deal",
-      "publisher": "Hospital Management",
-      "url": "https://www.hospitalmanagement.net/news/chugai-frontier-1bn-cancer-drug-deal/",
+      "publisher": "Pharmaceutical Technology",
+      "url": "https://www.pharmaceutical-technology.com/news/chugai-frontier-1bn-cancer-drug-deal/",
       "published_at": "2026-12-15T10:46:35Z"
     },
     {
