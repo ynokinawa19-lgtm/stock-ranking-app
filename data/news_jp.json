@@ -1,6 +1,18 @@
 {
   "7203.T": [
     {
+      "title": "Joby Stock Could Fall Further If The Market Turns",
+      "publisher": "Trefis",
+      "url": "https://www.trefis.com/stock/joby/articles/640155/joby-stock-could-fall-further-if-the-market-turns/2026-12-30",
+      "published_at": "2026-12-30T12:00:33Z"
+    },
+    {
+      "title": "Toyota Isn't Weighing a Nissan Stake as Hybrids Near 5 Million a Year",
+      "publisher": "GuruFocus.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/toyota-isnt-weighing-nissan-stake-112955222.html",
+      "published_at": "2026-12-30T11:29:55Z"
+    },
+    {
       "title": "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford’s Spot, Says Former Ford CEO",
       "publisher": "Stocktwits",
       "url": "https://stocktwits.com/news-articles/markets/equity/toyota-could-challenge-gm-for-us-market-lead-by-2027-hyundai-eyes-ford-s-spot-says-former-ford-ceo/cNdy0UDRafh",
@@ -17,18 +29,6 @@
       "publisher": "24/7 Wall St.",
       "url": "https://247wallst.com/investing/2026/12/28/honda-yields-nearly-3-7-while-another-global-auto-giant-has-suspended-its-dividend/",
       "published_at": "2026-12-28T16:47:38Z"
-    },
-    {
-      "title": "What Really Moves Joby Stock Before FAA Approval?",
-      "publisher": "Trefis",
-      "url": "https://www.trefis.com/stock/joby/articles/639064/cash-not-the-faa-decides-joby-s-next-six-months/2026-12-28",
-      "published_at": "2026-12-28T14:41:11Z"
-    },
-    {
-      "title": "Ford Stopped Chasing EVs to Make Money. A Ban on Chinese Cars Could Reward That Decision.",
-      "publisher": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/28/ford-stopped-chasing-evs-to-make-money-a-ban-on-chinese-cars-could-reward-that-decision/",
-      "published_at": "2026-12-28T13:18:19Z"
     }
   ],
   "6758.T": [
@@ -65,6 +65,18 @@
   ],
   "9984.T": [
     {
+      "title": "Big in Japan, Absent from Trial: GMO Internet Seeks Half a Billion in Damages But CEO Refuses Court Appearance",
+      "publisher": "CorpGov.com",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/big-japan-absent-trial-gmo-150314902.html",
+      "published_at": "2026-12-30T15:03:14Z"
+    },
+    {
+      "title": "Grab Is Down 50% From Its January High. What Will It Take to Get Back to $5?",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/grab-is-down-50-from-its-january-high-what-will-it-take-to-get-back-to-5?ref=yahoofinance&tlnk=yf-261230-c7jfvv5c",
+      "published_at": "2026-12-30T06:41:09Z"
+    },
+    {
       "title": "Arm Holdings Is Down 59% From Its June High. What Will It Take to Get Back to $450?",
       "publisher": "TIKR",
       "url": "https://www.tikr.com/blog/arm-holdings-is-down-59-from-its-june-high-what-will-it-take-to-get-back-to-450?ref=yahoofinance&tlnk=yf-261229-wrhxj3m8",
@@ -81,18 +93,6 @@
       "publisher": "TIKR",
       "url": "https://www.tikr.com/blog/openai-cash-burn-softbank-loan-arm-stock?ref=yahoofinance&tlnk=yf-261229-53cv5mc4",
       "published_at": "2026-12-29T15:37:05Z"
-    },
-    {
-      "title": "Trump’s FCC Proposes Up to 482 MHz More Spectrum for Satellite-to-Phone. That’s Great News for Starlink and AST SpaceMobile",
-      "publisher": "TIKR",
-      "url": "https://www.tikr.com/blog/trumps-fcc-proposes-up-to-482-mhz-more-spectrum-for-satellite-to-phone-thats-great-news-for-starlink-and-ast-spacemobile?ref=yahoofinance&tlnk=yf-261228-mv6g5f52",
-      "published_at": "2026-12-28T08:39:16Z"
-    },
-    {
-      "title": "Is SoftBank Group (TSE:9984) Still Trading At A Discount Or Is Its AI Story Priced In?",
-      "publisher": "Simply Wall St.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-group-tse-9984-still-200701329.html",
-      "published_at": "2026-12-27T20:07:01Z"
     }
   ],
   "8306.T": [
@@ -257,12 +257,6 @@
   ],
   "8035.T": [
     {
-      "title": "World shares are mixed after a pullback in major tech stocks drags Wall St lower",
-      "publisher": "Associated Press",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mixed-pullback-major-051001747.html",
-      "published_at": "2026-12-30T05:10:01Z"
-    },
-    {
       "title": "Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed",
       "publisher": "Investing.com",
       "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-mixed-ai-concerns-040624658.html",
@@ -285,6 +279,12 @@
       "publisher": "Reuters",
       "url": "https://finance.yahoo.com/news/analysis-us-chip-bill-threatens-230400247.html",
       "published_at": "2026-12-23T10:59:53Z"
+    },
+    {
+      "title": "AI chip curbs passed by Congress, SpaceX lands Starship booster, Nike ends deal with Durant",
+      "publisher": "Yahoo Finance Video",
+      "url": "https://finance.yahoo.com/video/ai-chip-curbs-passed-by-congress-spacex-lands-starship-booster-nike-ends-deal-with-durant-143854828.html",
+      "published_at": "2026-12-22T14:38:54Z"
     }
   ],
   "6861.T": [
@@ -386,14 +386,14 @@
   "4519.T": [
     {
       "title": "Chugai and Frontier agree $1.046bn cancer drug discovery licensing deal",
-      "publisher": "Hospital Management",
-      "url": "https://www.hospitalmanagement.net/news/chugai-frontier-1bn-cancer-drug-deal/",
+      "publisher": "Pharmaceutical Technology",
+      "url": "https://www.pharmaceutical-technology.com/news/chugai-frontier-1bn-cancer-drug-deal/",
       "published_at": "2026-12-15T10:46:35Z"
     },
     {
       "title": "Chugai and Frontier agree $1.046bn cancer drug discovery licensing deal",
-      "publisher": "Pharmaceutical Technology",
-      "url": "https://www.pharmaceutical-technology.com/news/chugai-frontier-1bn-cancer-drug-deal/",
+      "publisher": "Hospital Management",
+      "url": "https://www.hospitalmanagement.net/news/chugai-frontier-1bn-cancer-drug-deal/",
       "published_at": "2026-12-15T10:46:35Z"
     },
     {
